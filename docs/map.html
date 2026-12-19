@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seattle Streetcar Map</title>
+<link rel="icon" href="tram.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg style="display:none" xmlns="http://www.w3.org/2000/svg">
+<symbol id="chev" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+<symbol id="book" viewBox="0 0 24 24"><path d="M12 6Q8 3 2 5V19Q8 17 12 20Q16 17 22 19V5Q16 3 12 6V20"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path d="M5 12H19M12 5V19"/></symbol>
+<symbol id="minus" viewBox="0 0 24 24"><path d="M5 12H19"/></symbol>
+<symbol id="fit" viewBox="0 0 24 24"><path d="M4 9V4H9M15 4H20V9M20 15V20H15M9 20H4V15"/></symbol>
+<symbol id="stack" viewBox="0 0 24 24"><path d="m2 8 10-5 10 5-10 5ZM2 12l10 5 10-5M2 16l10 5 10-5"/></symbol>
+<symbol id="quality" viewBox="0 0 24 24"><path d="M3 20h18M5 16v-4m6 4V4m6 12V8"/></symbol>
+<symbol id="timer" viewBox="0 0 24 24"><circle cx="12" cy="14" r="8"/><path d="M12 6V2M9 2H15M18 8l2-2M12 14l3-4"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14" stroke-width="4"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path d="M7 5v14l12-7Z" fill="currentColor"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M20 12H4M11 5l-7 7 7 7"/></symbol>
+</svg>
+<main>
+<svg id="map" aria-label="Seattle streetcar network in 1919">
+  <g id="world">
+    <image href="osm.svg" x="-28000" y="-23500" width="51000" height="48500"/>
+    <image id="night" href="night.svg" x="-28000" y="-23500" width="51000" height="48500" opacity="0"/>
+    <g id="water"></g><g id="streets"></g>
+    <g id="tracks"></g><g id="stations"></g><g id="traffic"></g><g id="labels"></g>
+  </g>
+</svg>
+<div class="credit"><span id="scale"></span> <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a></div>
+<aside class="panel white">
+  <header>
+    <a href="./" aria-label="Seattle streetcar history" title="Seattle streetcar history"><img src="tram.svg" alt=""></a>
+    <div><h1>Seattle Streetcar Map</h1><div class="sub">1919 <i></i> Peak ridership year</div></div>
+    <button id="toggle" aria-label="Streetcar lines" aria-expanded="false"><svg class="down"><use href="#chev"/></svg></button>
+  </header>
+  <section id="directory">
+    <div class="stats"><div><b>133M</b>Est. annual rides</div><div><b>364K</b>Est. daily rides</div></div>
+    <div class="listhead"><h2>Streetcar lines</h2><span>17</span></div>
+    <nav id="lines"></nav>
+  </section>
+  <section id="detail" hidden></section>
+  <button class="reference" id="about"><svg><use href="#book"/></svg> History &amp; sources <svg><use href="#chev"/></svg></button>
+  <button class="reference" id="confidence"><svg><use href="#quality"/></svg> Data confidence <svg><use href="#chev"/></svg></button>
+</aside>
+<div class="tools">
+  <button id="layers" class="white" aria-label="Map layers" aria-expanded="false"><svg><use href="#stack"/></svg></button>
+  <div id="options" class="white" hidden>
+    <h2>Map layers</h2>
+    <label><input type="checkbox" checked value="cars">Streetcars</label>
+    <label><input type="checkbox" checked value="labels">Stop names</label>
+    <label><input type="checkbox" value="pop">Population estimates</label>
+  </div>
+  <div class="white zoom">
+    <button id="in" aria-label="Zoom in"><svg><use href="#plus"/></svg></button>
+    <button id="out" aria-label="Zoom out"><svg><use href="#minus"/></svg></button>
+    <button id="reset" aria-label="Fit network"><svg><use href="#fit"/></svg></button>
+  </div>
+  <div class="north">N<svg viewBox="0 0 24 30"><path d="M12 2 2 28 12 22Z" fill="#20323e"/><path d="M12 2 22 28 12 22Z" fill="white"/></svg></div>
+</div>
+<div class="legend white">
+<span><i class="keycar"></i>Streetcar</span><span><i class="stop"></i>Stop</span><span><i class="transfer"></i>Transfer</span>
+</div>
+<section class="controls white">
+ <button id="run" aria-label="Pause"><svg><use href="#pause"/></svg></button>
+ <div class="time"><output id="clock">8:00</output><span id="ampm">AM</span></div>
+ <div class="day">
+   <input id="minute" type="range" min="0" max="1440" value="480" step="0.1" aria-label="Time of day">
+   <div class="ticks"></div>
+   <div class="hours"><span>12 AM</span><span>3 AM</span><span>6 AM</span><span>9 AM</span><span>12 PM</span><span>3 PM</span><span>6 PM</span><span>9 PM</span><span>12 AM</span></div>
+ </div>
+ <div class="speed">
+   <button id="duration" aria-controls="pace" aria-expanded="false"><svg><use href="#timer"/></svg><span></span><svg class="down"><use href="#chev"/></svg></button>
+   <div id="pace" class="white" hidden>
+    <div><label for="length">Day length</label><output for="length"></output></div>
+    <input type="range" min="1" max="61" step="1" value="60" id="length">
+    <div>
+     <button value="1">1 min</button><button value="15">15 min</button>
+     <button value="30">30 min</button><button value="60">60 min</button>
+    </div>
+    <button value="61">Real Time <span>24 hours per day</span></button>
+   </div>
+ </div>
+</section>
+<div id="tooltip" class="white" hidden></div>
+<dialog id="history" aria-labelledby="article-title">
+ <div class="dialog-title"><button hidden id="return-summary" aria-label="Back to data confidence"><svg><use href="#arrow"/></svg></button><h2 id="article-title">History &amp; sources</h2><button id="dismiss" aria-label="Close"><svg><use href="#close"/></svg></button></div>
+ <article></article>
+</dialog>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>
