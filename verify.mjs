@@ -14,10 +14,16 @@ function changed(before, after) {
   console.log('Visible pixels changed', count)
   return count
 }
+import { stops, lines } from './docs/data.js'
 import { chromium } from 'playwright-core'
 import assert from 'node:assert/strict'
 import { mkdir, readFile } from 'node:fs/promises'
 
+const expectedPins = Object.fromEntries(
+  JSON.parse(await readFile('docs/network.geojson', 'utf8')).features
+    .filter((feature) => feature.geometry.type === 'Point')
+    .map(({ properties, geometry }) => [properties.id, geometry.coordinates]),
+)
 const stage = process.argv[2] || 'final'
 const browser = await chromium.launch({
   executablePath: process.env.CHROME || '/usr/bin/google-chrome',
@@ -132,15 +138,9 @@ try {
       }
       const rush = await frame()
       const testAlignment = async () => {
-        const errors = await page.evaluate(() => {
+        const errors = await page.evaluate((markers) => {
           const image = document.querySelector('#world image')
           const area = image.getBoundingClientRect()
-          const markers = {
-            sq: [-122.3342296, 47.6017368],
-            frm: [-122.3497629, 47.6495738],
-            junction: [-122.386774, 47.5611106],
-            faunt: [-122.3911944, 47.5175403],
-          }
           return [
             Math.abs(area.width / area.height - 51000 / 48500),
             ...Object.entries(markers).map(([key, [lon, lat]]) => {
@@ -155,6 +155,14 @@ try {
               )
             }),
           ]
+        }, {
+          ...expectedPins,
+          sq: [-122.3342296, 47.6017368],
+          frm: [-122.3497629, 47.6495738],
+          junction: [-122.386774, 47.5611106],
+          faunt: [-122.3911944, 47.5175403],
+          firstPike: [-122.3400015, 47.6088449],
+          pike: [-122.3378196, 47.6097652],
         })
         assert(Math.max(...errors) < 0.1, 'Geographic markers must register with the OSM extract')
       }
@@ -290,16 +298,32 @@ try {
       const routes = features.filter((f) => f.geometry.type === 'LineString')
       const locations = features.filter((f) => f.geometry.type === 'Point')
       assert.equal(routes.length, 17)
-      assert.equal(locations.length, 86)
-      for (const stop of locations)
-        assert(
-          routes.some((route) =>
-            route.geometry.coordinates.some(
-              ([lon, lat]) =>
-                lon === stop.geometry.coordinates[0] && lat === stop.geometry.coordinates[1],
-            ),
-          ),
-        )
+      assert.equal(locations.length, 89)
+      assert.equal(await page.locator('#stations .pin').count(), 89)
+      const byId = new Map(locations.map((f) => [f.properties.id, f]))
+      assert.equal(byId.size, Object.keys(stops).length)
+      assert.deepEqual(byId.get('firstPike').properties.lines, ['Q', 'A', 'W'])
+      assert.deepEqual(byId.get('pike').properties.lines, ['B'])
+      for (const [key, stop] of Object.entries(stops)) {
+        const pin = byId.get(key)
+        assert.equal(pin.properties.osmNode, stop.node)
+        assert.equal(pin.properties.location, stop.address)
+        assert.deepEqual(pin.properties.lines, lines.filter((l) => l.path.includes(key)).map((l) => l.id))
+        assert(pin.properties.lines.length > 0, key + ' has no line')
+      }
+      for (const route of routes) {
+        const line = lines.find((l) => l.id === route.properties.id)
+        assert.deepEqual(route.properties.stops, line.path)
+        let next = 0
+        for (const key of route.properties.stops) {
+          const [x, y] = byId.get(key).geometry.coordinates
+          const index = route.geometry.coordinates.findIndex(
+            ([lon, lat], i) => i >= next && lon === x && lat === y,
+          )
+          assert(index >= 0, line.id + ' misses ' + key + ' in route order')
+          next = index + 1
+        }
+      }
       const alki = routes.find((f) => f.properties.id === 'A')
       assert(
         alki.geometry.coordinates.some(

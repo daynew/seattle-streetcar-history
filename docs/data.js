@@ -65,6 +65,18 @@ export const stops = {
     label: 'Westlake',
   },
   pike: { node: 53142967, area: 'downtown', address: '3rd Ave & Pike St' },
+  virginia: {
+    node: 53144743,
+    area: 'downtown',
+    address: '1st Ave & Virginia St',
+    ref: 'elevated',
+  },
+  firstPike: {
+    node: 53142964,
+    area: 'downtown',
+    address: '1st Ave & Pike St',
+    ref: 'firstPike',
+  },
   union: {
     node: 53205952,
     area: 'downtown',
@@ -81,6 +93,12 @@ export const stops = {
     dir: 'w',
     label: 'Pioneer Square',
     ref: 'pergola',
+  },
+  washington: {
+    node: 53168035,
+    area: 'downtown',
+    address: '1st Ave S & S Washington St',
+    ref: 'elevated',
   },
   stone: { node: 53218389, area: 'wall', address: 'Stone Way N & N 34th St' },
   lat: { node: 53079348, area: 'wall', address: 'Latona Ave NE & NE 45th St' },
@@ -113,7 +131,7 @@ export const stops = {
   g70: { node: 60977921, area: 'green', address: 'Woodlawn Ave NE & NE 71st St' },
   g65: { node: 53220338, area: 'green', address: 'Woodlawn Ave N & N 65th St' },
   w45: {
-    node: 53185826,
+    node: 53185827,
     area: 'wall',
     address: 'N 45th St & Wallingford Ave N',
     dir: 's',
@@ -244,7 +262,7 @@ export const stops = {
   },
   hol: { node: 53028089, area: 'south', address: '1st Ave S & S Holgate St' },
   spo: { node: 4547527319, area: 'south', address: '1st Ave S & S Spokane St' },
-  hbor: { node: 8011576696, area: 'west', address: 'Harbor Island, Spokane St' },
+  hbor: { node: 8011576696, area: 'west', address: 'Harbor Island, SW Spokane St' },
   del: { node: 53003665, area: 'west', address: 'Delridge Way SW & SW Spokane St' },
   aval: { node: 52969130, area: 'west', address: 'SW Avalon Way & Fauntleroy Way SW' },
   junction: {
@@ -361,12 +379,19 @@ export const evidence = {
   roy: 'The counterbalance helped loaded cars climb the hill from Roy Street.',
   c15: 'The outbound line reached Prospect. Returning cars turned off 15th at Mercer.',
   park: 'The January 1920 plan places the eastern end of the track at Madison Park.',
+  virginia:
+    'The September 1919 bulletin traces the Alki and Fauntleroy lines along First Avenue from Virginia to Washington. It does not specify a platform at Virginia.',
+  firstPike:
+    'A 1919 photograph by Webster & Stevens shows tracks and streetcars on First Avenue at Pike Street. A passenger stop here is inferred.',
   sq: 'The 1909 pergola sheltered passengers on the James and Yesler cable lines.',
+  washington:
+    'In September 1919 the railway moved the Alki and Fauntleroy transfer point from First and Jackson to First and Washington, where cars entered the elevated line.',
   les: 'Cable service reached Leschi Park from Pioneer Square in 1887.',
   junction: 'The two lines met at California and Alaska in April 1907.',
   south: 'The 1909 routing ended at 14th and Cloverdale.',
 }
 
+const routingSources = { A: 'elevated', W: 'elevated', Q: 'raymer', X: 'news' }
 export const lines = [
   [
     'B',
@@ -379,21 +404,28 @@ export const lines = [
   ['P', 'Phinney Ridge', '#f28b16', 34, 'phinney', 'grw zoo wood frm dex westlake lake pine'],
   ['G', 'Green Lake', '#1aab60', 35, 'wreck', 'g85 g70 g65 w45 w42 w39 frm dex westlake lake pine'],
   ['U', 'University', '#007cdb', 40, 'news', 'rav cow ud bridge martin lynn el pine'],
-  ['X', 'Ballard to University', '#497b9b', 34, 'cross', 'market b15 leary frm stone w45 lat roos ud'],
-  ['Q', 'Queen Anne', '#d73d8e', 23, 'hill', 'qa comstock roy den bell pine pike union'],
+  ['X', 'Ballard to University', '#497b9b', 34, 'cross', 'market b15 leary frm stone w45 lat roos ud bridge'],
+  ['Q', 'Queen Anne', '#d73d8e', 23, 'hill', 'qa comstock roy den bell virginia firstPike sq'],
   ['C', 'Capitol Hill', '#824bc5', 24, 'capitol', 'c15 cmerc john cpine broad pine'],
   ['T', 'Broadway', '#967336', 29, 'news', 'ud bridge martin aloha royE broad bm first'],
   ['M', 'Madison', '#ee6b20', 30, 'track', 'park valley m23 m15 bm mad'],
   ['J', 'James Street', '#1399a8', 13, 'pergola', 'jend j12 first james sq'],
   ['Y', 'Yesler Way', '#c8375b', 20, 'yesler', 'les y32 y23 y12 sq'],
-  ['A', 'Alki Beach', '#ef5e70', 41, 'track', 'alki beach head harbor del hbor spo hol king sq'],
+  [
+    'A',
+    'Alki Beach',
+    '#ef5e70',
+    41,
+    'track',
+    'alki beach head harbor del hbor spo hol king washington sq firstPike virginia',
+  ],
   [
     'W',
     'West Seattle',
     '#4e5acf',
     47,
     'endolyne',
-    'faunt morg junction aval harbor del hbor spo hol king sq',
+    'faunt morg junction aval harbor del hbor spo hol king washington sq firstPike virginia',
   ],
   ['S', 'South Park', '#009782', 43, 'south', 'south clo bai val spo hol king sq'],
   ['H', 'Beacon Hill', '#c3920b', 28, 'beacon', 'hend han bh jac sq'],
@@ -405,6 +437,7 @@ export const lines = [
   color,
   minutes,
   ref,
+  routingSource: routingSources[id],
   path: path.split(' '),
 }))
 const demand = Object.fromEntries(lines.map((line) => [line.id, 0]))

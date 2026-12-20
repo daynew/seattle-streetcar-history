@@ -42,6 +42,10 @@ export const sources = {
     'Seattle Municipal Railway News, September 5, 1919, transcription by Rob Ketcherside',
     'https://www.zombiezodiac.com/rob/hplb/content/history/seattle_municipal_railway_news_142.html',
   ],
+  firstPike: [
+    'Webster & Stevens, Traffic at First and Pike, 1919, MOHAI 6183',
+    'https://commons.wikimedia.org/wiki/File:Traffic_at_First_and_Pike,_1919_(MOHAI_6183).jpg',
+  ],
   opening: [
     'The Seattle Times, April 1, 1919, p. 10, quoted by HistoryLink',
     'https://www.historylink.org/File/2535',
@@ -167,7 +171,12 @@ export const history = `
 <p>The ${cite('track')} guides this reconstruction of ${lines.length} corridors and ${Object.keys(stops).length} locations. Select a stop to see the modern OpenStreetMap reference point. A historical source may document an intersection or terminus without specifying the exact platform. Letters and colors are map keys.</p>
 <p>Streets, water and parks come from ${cite('osm')} via the ${cite('extract')} dated December 18, 2026. The map uses a local projection centered on Seattle. It omits freeways and simplifies smaller features. Shorelines and streets have changed since 1919.</p>
 <p>Lines follow present-day street centers as a guide to the historical corridors. Alternating colors indicate shared segments. Alignments between stops are estimates, particularly on former rights of way near Georgetown, the ${cite('crossing')}, Westlake, Endolyne and Leschi. The South Park route follows the ${cite('pse')} along First Avenue South. See the ${cite('endolyne')} for the old southern terminus. Download the coordinates in the research CSV.</p>
-<p>The map shows the network after the University Bridge opened in July 1919. It includes the separate Rainier Valley railway to Rainier Beach. It omits its extension to Renton, regional interurbans and some local service. The Madison corridor combines electric and cable segments. A continuous colored line can include a change of car.</p>
+<p>The map shows selected routes and passenger stops after the University Bridge opened in July 1919. It includes the separate Rainier Valley railway to Rainier Beach. It omits its extension to Renton, regional interurbans and some local service. The Madison corridor combines electric and cable segments. A continuous colored line can include a change of car.</p>
+<p>Alki (A) and Fauntleroy (W, West Seattle) cars shared First Avenue between Washington and Virginia streets. The September railway bulletin describes this route. A 1919 photograph shows the tracks at First and Pike, two blocks west of the Third Avenue stop on this map. The passenger stop at First and Pike is an estimate.</p>
+<p>${cite('elevated')} · ${cite('firstPike')}</p>
+<p>Queen Anne (Q) follows First Avenue here based on the 1910 guide to West Queen Anne service. Its downtown stops and turnaround are estimates. The photo’s route numbers are separate from this map’s letter codes.</p>
+<p>Ballard to University (X) connects at NE 40th based on an Eastlake account of the transfer. The approach along University Way and the short connection from Martin Street to Eastlake Avenue are approximate.</p>
+<p>${cite('raymer')} · ${cite('news')}</p>
 <p>Choose a stop to see its evidence. A documented location may be a platform, junction or operating stop. For example, the Green Lake car picked up passengers at N 42nd and had to stop for safety at N 39th. Other positions are estimates along documented routes. The transfer symbols group nearby connections.</p>
 <p>${cite('wreck')} · ${cite('news')} · ${cite('rainier')}</p>
 <h3 id="model">Daily rides by corridor</h3>
@@ -210,7 +219,7 @@ ${table(
   ],
 )}
 <p>${cite('firstLast')}</p>
-<p>In September the railway announced that Alki and Fauntleroy cars would use the elevated tracks. The list of stations includes Massachusetts, Holgate and Hanford. The map simplifies this shared section using modern reference points.</p>
+<p>In September the railway announced that Alki and Fauntleroy cars would enter the elevated line at First and Washington. Its list of stations includes Massachusetts, Holgate and Hanford. The Spokane Street transfer moved from First to Whatcom Avenue. South of Washington Street, the map uses modern reference points at King and Spokane streets to approximate the elevated route. The exact passenger stops there remain uncertain.</p>
 <p>${cite('elevated')}</p>
 <h3>How often did cars run?</h3>
 <p>The surviving examples below come from different years. They show why the gaps between animated cars can overstate a passenger’s wait.</p>

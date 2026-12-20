@@ -206,7 +206,7 @@ for (const l of lines) {
         .filter((k) => stops[k])
         .map((k) => stops[k].address)
         .join(' | '),
-    ['peak', l.id === 'U' ? 'news' : 'density', l.ref],
+    ['peak', l.id === 'U' ? 'news' : 'density', l.ref, l.routingSource].filter(Boolean),
   ])
 }
 for (const [id, [name, weight]] of Object.entries(areas)) {
@@ -284,6 +284,8 @@ for (const line of lines) {
       id: line.id,
       name: line.name,
       source: sources[line.ref][1],
+      routingSource: line.routingSource && sources[line.routingSource][1],
+      stops: line.path,
       alignment: 'Estimated',
       attribution,
     },
@@ -297,6 +299,8 @@ for (const [key, stop] of Object.entries(stops)) {
       id: key,
       location: stop.address,
       osmNode: stop.node,
+      lines: lines.filter((line) => line.path.includes(key)).map((line) => line.id),
+      evidence: evidence[key],
       source: stop.ref ? sources[stop.ref][1] : null,
       history: stop.ref ? 'Documented location' : 'Estimate',
       attribution,

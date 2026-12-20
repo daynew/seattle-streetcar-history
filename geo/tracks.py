@@ -3,7 +3,7 @@
 import json, sys, math, subprocess
 from itertools import groupby, pairwise
 import networkx as nx
-from shapely.geometry import LineString
+from shapely.geometry import LineString, Point
 
 data = json.loads(
     subprocess.check_output(
@@ -16,6 +16,18 @@ data = json.loads(
     )
 )
 nodes = {key: s["node"] for key, s in data["stops"].items()}
+streets = {node: set() for node in nodes.values()}
+addresses = {
+    key: s["address"].rsplit(", ", 1)[-1].partition(" near ")
+    for key, s in data["stops"].items()
+}
+nearby = {near: [] for _, _, near in addresses.values() if near}
+short = dict(
+    zip(
+        "North South East West Northeast Northwest Southeast Southwest Street Boulevard Avenue Place Drive Road Highway".split(),
+        "N S E W NE NW SE SW St Blvd Ave Pl Dr Rd Hwy".split(),
+    )
+)
 G = nx.Graph()
 coords = {}
 
@@ -35,6 +47,12 @@ for row in open(sys.argv[1]):
     ):
         continue
     coords.update(zip(ids, pts))
+    label = " ".join(short.get(word, word) for word in name.split())
+    for node in ids:
+        if node in streets and label:
+            streets[node].add(label)
+    if label in nearby:
+        nearby[label].append(LineString([metric(n) for n in ids]))
     for a, b in pairwise(ids):
         length = math.dist(metric(a), metric(b))
         G.add_edge(
@@ -46,9 +64,25 @@ for row in open(sys.argv[1]):
             * (1 if kind in ["primary", "secondary", "tertiary"] else 1.45),
         )
 
+for key, node in nodes.items():
+    address = data["stops"][key]["address"]
+    stop = f"{key} ({address}, OSM node {node})"
+    if node not in coords:
+        sys.exit(f"{stop}: node missing from the road extract")
+    roads, _, near = addresses[key]
+    if not streets[node].issuperset(roads.split(" & ")):
+        found = ", ".join(sorted(streets[node])) or "no named roads"
+        sys.exit(f"{stop}: street mismatch, found {found}")
+    if near:
+        point = Point(metric(node))
+        if not any(point.distance(line) <= 100 for line in nearby[near]):
+            sys.exit(f"{stop}: no segment of {near} within 100 m")
+
 # Named turns keep the fit on the intended corridor. A gap joins the two
 # flanking OSM references directly where today's streets would require a detour.
 via = {
+    "bridge martin": [32171831],
+    "martin lynn": [None, 2670907707],
     "stone w45": [53199797],
     "w45 w42": [5118314370],
     "aval harbor": [11311062085],
@@ -69,6 +103,7 @@ via = {
         53114617,
     ],
     "lake pine": [53187907, None],
+    "king washington": [53088988, 53088986],
     "king sq": [53088988, None],
 }
 sections = {}

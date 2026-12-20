@@ -9,14 +9,12 @@ export function network(lines) {
     line.stations = [0]
     line.path.slice(1).forEach((end, i) => {
       const start = line.path[i]
-      const key = start + ' ' + end
-      if (!segments.has(key)) {
-        const points = [locations[start], ...sections[key], locations[end]].map(project)
-        segments.set(key, { points, services: [] })
-      }
-      const segment = segments.get(key)
-      segment.services.push(line)
-      line.points.push(...segment.points.slice(1))
+      const points = [locations[start], ...sections[start + ' ' + end], locations[end]].map(project)
+      // Shared track can appear in opposite orders in two itineraries.
+      const key = JSON.stringify(start < end ? points : points.toReversed())
+      if (!segments.has(key)) segments.set(key, { points, services: [] })
+      segments.get(key).services.push(line)
+      line.points.push(...points.slice(1))
       line.stations.push(line.points.length - 1)
     })
   }

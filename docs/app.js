@@ -476,6 +476,7 @@ function show(route = null, stop = null) {
       '<small>Estimated daily rides · 1919</small></div>' +
       '<button class="method" data-section="model">How we estimated rides</button><h3>Route evidence</h3><p>' +
       cite(route.ref) +
+      (route.routingSource ? ' · ' + cite(route.routingSource) : '') +
       (route.id === 'S'
         ? '<p>Georgetown to Spokane Street is an inferred link. The former 8th Avenue South bridge carried cars across the Duwamish. ' +
           cite('crossing') +
