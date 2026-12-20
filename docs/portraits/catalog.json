@@ -1,0 +1,830 @@
+[
+  {
+    "id": "first-and-pike",
+    "title": "First & Pike",
+    "short": "First & Pike",
+    "subtitle": "Looking northeast along First Avenue",
+    "point": [
+      -122.3400015,
+      47.6088449
+    ],
+    "locationNote": "First Avenue at Pike Street, beside Pike Place Market. The photograph shows streetcars in traffic. It does not establish a boarding stop.",
+    "osmNode": 53142964,
+    "size": [
+      835,
+      581
+    ],
+    "distance": 26.014,
+    "then": {
+      "file": "first-and-pike-1919.jpg",
+      "date": "1919",
+      "credit": "Webster & Stevens, MOHAI",
+      "source": "https://digitalcollections.lib.washington.edu/digital/collection/imlsmohai/id/6183",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Traffic_at_First_and_Pike%2C_1919_%28MOHAI_6183%29.jpg",
+      "rights": "MOHAI states All Rights Reserved. Wikimedia Commons marks the photograph public domain in the United States. Redistribution has not been cleared.",
+      "item": "1983.10.8580",
+      "dateBasis": "MOHAI dates the original glass negative to 1919.",
+      "repository": "Museum of History & Industry, Seattle",
+      "collection": "PEMCO Webster & Stevens Collection",
+      "creditLine": "PEMCO Webster & Stevens Collection, Museum of History & Industry, Seattle; All Rights Reserved",
+      "reproductionSource": "https://commons.wikimedia.org/wiki/File:Traffic_at_First_and_Pike,_1919_(MOHAI_6183).jpg",
+      "archiveImage": "https://digitalcollections.lib.washington.edu/digital/api/collection/imlsmohai/id/6183/download",
+      "digitalItem": "imlsmohai 6183",
+      "photographerReference": "W&S 74,857",
+      "crop": [
+        20,
+        100,
+        835,
+        581
+      ],
+      "originalFilename": "Traffic_at_First_and_Pike,_1919_(MOHAI_6183).jpg",
+      "dimensions": [
+        875,
+        700
+      ],
+      "sha256": "d73bb15ade2b26a44941ae7458d21d729b65b8e7d9ee6640714b33624299850b",
+      "photographer": "Webster & Stevens",
+      "dateType": "capture"
+    },
+    "now": {
+      "file": "pike-2023.jpg",
+      "date": "2023",
+      "credit": "Jean Sherrard",
+      "source": "https://pauldorpat.com/2023/12/07/seattle-now-then-streetcars-at-first-and-pike-1919/",
+      "image": "https://i0.wp.com/pauldorpat.com/wp-content/uploads/2023/12/NT-First-Avenue-Streetcars-NOW.jpeg?ssl=1",
+      "rights": "No reuse license verified. Keep local.",
+      "item": "WordPress attachment 75898",
+      "dateBasis": "The December 2023 article dates this view to early November. The year follows the publication context.",
+      "publication": "Seattle Now & Then",
+      "published": "2023-12-07",
+      "originalFilename": "NT-First-Avenue-Streetcars-NOW.jpeg",
+      "dimensions": [
+        1280,
+        887
+      ],
+      "sha256": "875385148f19d07512d8a598ef547c0d37e12610e2a97181e85e7d94fde95dae",
+      "photographer": "Jean Sherrard",
+      "dateType": "capture",
+      "external": true
+    },
+    "captions": [
+      "Streetcars 530 and 370 share First Avenue with a line of automobiles as pedestrians cross toward Pike Place Market.",
+      "The Statue of Liberty marks the Liberty Theatre on the right. The model estimates the colors and the details of the crowd.",
+      "What if streetcars still ran here in 2023? The model keeps the 1919 tracks and cars beneath a skyline of glass towers.",
+      "Jean Sherrard photographed the crossing from the HistoryLink office in early November 2023. Pedestrians still cross the brick paving, but the rails are gone."
+    ]
+  },
+  {
+    "id": "ballard-bridge",
+    "title": "Ballard Bridge",
+    "short": "Ballard",
+    "subtitle": "Opening day for the municipal streetcar over Salmon Bay",
+    "point": [
+      -122.376234,
+      47.66233
+    ],
+    "locationNote": "Approximate position on 15th Avenue NW approaching the south bascule pier, OSM way 370778207. The model follows Paul Dorpat’s account of the return trip and looks north. The print instead says the car was on its way to Ballard. This is a ceremonial photo stop. The nearest route drawn over Salmon Bay is about 150 m from this point.",
+    "size": [
+      1200,
+      835
+    ],
+    "distance": 11.75,
+    "then": {
+      "file": "archive.jpg",
+      "date": "Jan. 27, 1918",
+      "credit": "City of Seattle, Street and Sewer Department · Seattle Municipal Archives 12506, via Seattle Now & Then",
+      "source": "https://pauldorpat.com/2010/04/24/seattle-now-then-bound-for-ballard/",
+      "image": "https://pauldorpat.com/wp-content/uploads/2010/04/ballard-bridge-trolleyweb1.jpg",
+      "rights": "Unknown for this reproduction. Local study copy only.",
+      "sha256": "8a39ee344cdca303013d525df257cb51fd7e4ad824602c40a4fc554852f04f50",
+      "dimensions": [
+        1200,
+        835
+      ],
+      "external": true
+    },
+    "now": {
+      "file": "recent.jpg",
+      "date": "Published Nov. 5, 2025",
+      "credit": "Seattle Department of Transportation",
+      "source": "https://sdotblog.seattle.gov/2025/11/05/15th-ave-nw-and-ballard-bridge-project-complete/",
+      "image": "https://sdotblog.seattle.gov/wp-content/uploads/sites/10/2025/11/Image-03.jpg",
+      "rights": "SDOT. Redistribution permission unverified. Local study copy only.",
+      "sha256": "14fd13bf98c296e62e82035ca80b8bd0167e3045b27f533535a736a08d1f17bc",
+      "dimensions": [
+        2048,
+        1536
+      ],
+      "external": true
+    },
+    "captions": [
+      "Spectators crowd the plank deck beside car 108 on the inaugural municipal run to Ballard. Its destination sign reads SPECIAL.",
+      "The model looks north, following the account of a return trip. The print says the car was bound for Ballard. Paint colors and crowd details are estimates.",
+      "Imagine car 108 still crossing Salmon Bay. The rails share the inside lanes, and one control tower overlooks the modern deck.",
+      "SDOT looks south toward Interbay from above the same span after repaving. The green tower stands at the far end of the drawbridge, on the left."
+    ]
+  },
+  {
+    "id": "second-bell",
+    "title": "Second Avenue & Bell Street",
+    "short": "Belltown",
+    "subtitle": "Looking northwest along Second Avenue toward Bell Street",
+    "point": [
+      -122.34553,
+      47.61395
+    ],
+    "locationNote": "Car 272 is just southeast of Bell Street. The pin estimates its position along Second Avenue from the gables on the southeast corner. The photograph does not establish a boarding stop. The nearest line on the 1919 map is about a block away.",
+    "size": [
+      1280,
+      700
+    ],
+    "distance": 18.7,
+    "then": {
+      "file": "archive.jpg",
+      "date": "c. 1940",
+      "credit": "Photographer unknown, Seattle Now & Then",
+      "source": "https://pauldorpat.com/2019/02/03/seattle-now-then-2nd-and-bell/",
+      "image": "https://pauldorpat.com/wp-content/uploads/2019/02/BELL-SECOND-ca.-1940-THEN.jpeg",
+      "rights": "No reproduction license identified. Local preview only.",
+      "dimensions": [
+        1280,
+        700
+      ],
+      "sha256": "4d5e778cb139e0a9125f09c1ac2e0a12e626e2ddc6748e7ee06ac5db44043bdf",
+      "repository": "Seattle Now & Then",
+      "item": "WordPress attachment 44943",
+      "external": true
+    },
+    "now": {
+      "file": "recent.jpg",
+      "date": "2019",
+      "credit": "Seattle Now & Then, posted by Jean Sherrard",
+      "source": "https://pauldorpat.com/2019/02/03/seattle-now-then-2nd-and-bell/",
+      "image": "https://pauldorpat.com/wp-content/uploads/2019/02/2nd-and-Bell-NOW.jpeg",
+      "rights": "Photographer not separately credited in the post. No reproduction license identified. Local preview only.",
+      "dimensions": [
+        1280,
+        846
+      ],
+      "sha256": "ca624b726a76054767bd292331684c9e2a3192763592270a6f6125d08be4e447",
+      "repository": "Seattle Now & Then",
+      "item": "WordPress attachment 44944",
+      "external": true
+    },
+    "captions": [
+      "Car 272 carries a route 1 placard and an Auditorium sign. The Wayne Apartments rise above the striped tavern awning.",
+      "A reconstruction of the streetcar and its folding fender. The colors, building depths and painted advertisement are estimates.",
+      "What if the rails had stayed? Car 272 shares Second Avenue with the storefronts and street trees of 2019.",
+      "The 2019 photograph shows a Solid Ground shuttle and the familiar gables above Neon Boots."
+    ]
+  },
+  {
+    "id": "cowen-park",
+    "title": "Cowen Park at Ravenna Boulevard",
+    "short": "Cowen Park",
+    "subtitle": "Looking northeast from University Way toward the 15th Avenue crossing",
+    "point": [
+      -122.3130195,
+      47.671175
+    ],
+    "locationNote": "Park entrance at the north end of University Way, where Cowen Place meets NE Ravenna Boulevard. OSM node 59596694 marks the bend. The Eastlake car is farther along the track. The pin does not identify a boarding stop. The map’s selected 1919 routes end about 300 m short of this view.",
+    "size": [
+      1600,
+      918
+    ],
+    "distance": 26,
+    "then": {
+      "file": "archive.jpg",
+      "date": "Probably late 1909",
+      "credit": "Asahel Curtis studio, courtesy of Clarence Brannman via Paul Dorpat",
+      "source": "https://pauldorpat.com/2009/08/02/cowen-park-portal/",
+      "image": "https://i0.wp.com/pauldorpat.com/wp-content/uploads/2009/08/cowen-pk-entre-then-web1.jpg",
+      "rights": "No license stated for this reproduction. Local study only.",
+      "size": [
+        1600,
+        918
+      ],
+      "sha256": "15821b1beeb7bca62b0d30c8c405c8a19d41628ecd3ac8169da1a77020e0da0b",
+      "item": "Seattle Now & Then attachment 4021. Studio negative number omitted.",
+      "dateBasis": "Dorpat places the negative near the end of the studio's 1909 sequence.",
+      "dimensions": [
+        1600,
+        918
+      ],
+      "external": true
+    },
+    "now": {
+      "file": "recent.jpg",
+      "date": "2003",
+      "credit": "Photographer uncredited, Paul Dorpat’s Seattle Now & Then",
+      "source": "https://pauldorpat.com/2009/08/02/cowen-park-portal/",
+      "image": "https://i0.wp.com/pauldorpat.com/wp-content/uploads/2009/08/cowen-pk-entre-now-web1.jpg",
+      "rights": "No reproduction license stated. Local study only.",
+      "size": [
+        1600,
+        1140
+      ],
+      "sha256": "168be844a7201a6724c713db637f92a01fb3678c96b13d8bd87ef9938d0e8e31",
+      "item": "Seattle Now & Then attachment 4022",
+      "dateBasis": "The repeat accompanied the June 8, 2003 Sunday Times feature. The online essay appeared in 2009.",
+      "dimensions": [
+        1600,
+        1140
+      ],
+      "external": true
+    },
+    "captions": [
+      "An Eastlake trolley rounds the curve beside Cowen Park’s log gateway. Three people wait by the dirt road.",
+      "The model follows the curve past the timber shelter. The colors and the car number, provisionally read as 371, are estimates.",
+      "What if the rails stayed? The trolley shares the paved bend with parked cars, beside the newer stone gate and spring flowers.",
+      "The 2003 repeat shows pedestrians crossing Ravenna Boulevard. Stone pillars have replaced the log roof and fence."
+    ]
+  },
+  {
+    "id": "broadway-james",
+    "title": "Broadway & James",
+    "short": "First Hill",
+    "subtitle": "North on Broadway at the James Street cable terminal",
+    "point": [
+      -122.3207746,
+      47.6072341
+    ],
+    "locationNote": "Broadway meets James Street and East James Way at OSM node 53073247. The pin marks the photographed junction. The route 11 display belongs to the photograph’s era.",
+    "size": [
+      1200,
+      653
+    ],
+    "distance": 29.5,
+    "then": {
+      "file": "archive.jpg",
+      "date": "Feb. 18, 1940 (PNRA)",
+      "credit": "Harold Hill · Pacific Northwest Railroad Archive WWASMR-11-005 · print courtesy of Lawton Gowey",
+      "source": "https://atom.pnrarchive.org/index.php/seattle-municipal-railway-car-501-seattle-washington-1940",
+      "image": "https://i0.wp.com/pauldorpat.com/wp-content/uploads/2016/04/x-james-street-cable-power-house-james-and-broadway-lk-north-ca-1939-web.jpg",
+      "rights": "Subject to PNRA reproduction policy. Local comparison only.",
+      "repository": "Pacific Northwest Railroad Archive, Walter W. Ainsworth Collection. US WaBuPNRA D0063-010-014-001-012-WWASMR-11-005.",
+      "dateBasis": "PNRA catalog date. Seattle Now & Then estimates 1939 on this print and reports the last James service on February 17, 1940. Exact date uncertain.",
+      "sha256": "2a119f89eecb8e0400d59fc7a7d1151f554a17cf875c7026ef2688a10213f903",
+      "dimensions": [
+        1200,
+        653
+      ],
+      "printSource": "https://pauldorpat.com/2016/04/16/seattle-now-then-james-street-cable-cars/",
+      "archiveImage": "https://atom.pnrarchive.org/uploads/r/pacific-northwest-railroad-archive-burien-wa-3/a/c/f/acf1b586aea791d9c9bba779c309d86a5f87aa74b97cd9bb5389628d041b1e7e/WWASMR-11-005.jpg",
+      "external": true
+    },
+    "now": {
+      "file": "recent.jpg",
+      "date": "2021",
+      "credit": "Jean Sherrard · Seattle Now & Then",
+      "source": "https://pauldorpat.com/2021/10/21/seattle-now-then-streetcar-and-cable-car-broadway-and-james-1940/",
+      "image": "https://i0.wp.com/pauldorpat.com/wp-content/uploads/2021/10/NT-streetcar-book-NOW.jpg",
+      "rights": "Jean Sherrard. Redistribution unconfirmed. Local comparison only.",
+      "repository": "Seattle Now & Then, October 21, 2021. No archive identifier supplied.",
+      "dateBasis": "Published in 2021. File metadata records September 2021.",
+      "sha256": "2b219b419000cd7cdf5d6e7724fe46d59704837a2d4f474eae2c4c73feffa3ac",
+      "dimensions": [
+        3000,
+        2000
+      ],
+      "external": true
+    },
+    "captions": [
+      "Car 501 heads north on route 11. Cable car 71 stands beside the Union Trunk powerhouse. The archive dates this view to Feb. 18, a day after the reported last James Street run.",
+      "The model reconstructs the crossing and the Policemen’s Ball poster on 501. Paint colors and building depths are estimates.",
+      "Imagine both cars still meeting beside First Hill’s glass buildings and green bike lane. The historic cable terminal is gone.",
+      "Jean Sherrard photographed author Mike Bergman beside a gold First Hill streetcar in 2021."
+    ]
+  },
+  {
+    "id": "first-cherry",
+    "title": "First & Cherry",
+    "short": "Front Street",
+    "subtitle": "Looking northwest from Cherry Street after the Great Seattle Fire",
+    "point": [
+      -122.3343638,
+      47.6026172
+    ],
+    "locationNote": "Front Street, now First Avenue, just north of Cherry. OSM node 10743338429 on way 632177512 approximates the cable cars in the foreground. This 1889 cable route predates the map’s 1919 network.",
+    "size": [
+      2700,
+      3667
+    ],
+    "distance": 14.5,
+    "then": {
+      "file": "archive.jpg",
+      "date": "June 1889",
+      "credit": "Photographer unknown, courtesy of Dan Kerlee and Orv Mallott",
+      "source": "https://pauldorpat.com/2020/05/28/seattle-now-then-post-fire-front-street-cable-railway-1889/",
+      "image": "https://i0.wp.com/pauldorpat.com/wp-content/uploads/2020/05/NT-fire-and-cable-rail-THEN.jpg",
+      "dimensions": [
+        2700,
+        3667
+      ],
+      "sha256": "32a5dd310adc4076a5a1c64153f37a00620ff1482024d2b9cee14354214ebda0",
+      "rights": "No license stated for this scan. Keep local.",
+      "item": "Seattle Now & Then attachment 60328. No accession number given.",
+      "dateBasis": "The print says June 6, the date of the fire. Clay Eals argues the picture was taken days later, possibly June 18, when the press reported the resumption of service.",
+      "external": true
+    },
+    "now": {
+      "file": "recent.jpg",
+      "date": "2020",
+      "credit": "Jean Sherrard, Seattle Now & Then",
+      "source": "https://pauldorpat.com/2020/05/28/seattle-now-then-post-fire-front-street-cable-railway-1889/",
+      "image": "https://i0.wp.com/pauldorpat.com/wp-content/uploads/2020/05/NT-fire-and-cable-rail-NOW-10-inches-wide.jpg",
+      "dimensions": [
+        3000,
+        2951
+      ],
+      "sha256": "12385ba7c9ecfac1e75506e6dcb2c03dc3e423a7481676eb787a6c02dbcfb403",
+      "rights": "No license stated. Keep local.",
+      "item": "Seattle Now & Then attachment 60329",
+      "dateBasis": "Published May 28, 2020 in The Seattle Times. The caption places the scene near the fire’s 131st anniversary.",
+      "external": true
+    },
+    "captions": [
+      "Fifteen men pose with Front Street grip car 6 and trailer 2 beneath the burned shell of Merchants National Bank.",
+      "The gripman could engage a moving cable beneath the street to pull both cars. Paint, faces and the partly hidden ironwork are estimates.",
+      "An imagined stop at Cherry keeps the cable cars beside the newer garage and storefront. The wires above belong to trolley buses.",
+      "Collectors Dan Kerlee and Orv Mallott stand in the 2020 repeat. The ten-story parking garage behind them was built in 1968."
+    ]
+  },
+  {
+    "id": "madison-trestle",
+    "title": "E Madison St & 29th Ave E",
+    "short": "Madison Valley",
+    "subtitle": "Looking northeast across the Madison Street trestle",
+    "point": [
+      -122.29527,
+      47.6241
+    ],
+    "locationNote": "Approximate western approach, just east of 29th on East Madison Street. The car is near the opposite end of the trestle. This pin marks the view, not a documented stop.",
+    "size": [
+      1500,
+      810
+    ],
+    "distance": 10,
+    "then": {
+      "file": "archive.jpg",
+      "date": "c. 1915",
+      "credit": "Photographer unknown, courtesy of Lawton Gowey via Seattle Now & Then",
+      "source": "https://pauldorpat.com/2011/05/21/seattle-now-then-madison-trolley-accident/",
+      "image": "https://pauldorpat.com/wp-content/uploads/2011/05/mad-testle-top-then-web1.jpg",
+      "rights": "No license stated. Local reference only.",
+      "original": "mad-testle-top-then-web1.jpg",
+      "dateBasis": "Undated. Paul Dorpat identifies the apartments at right as built in 1914 and suggests the view may be from shortly thereafter.",
+      "sha256": "96327beb0381c316e3c6af93fabc7c7a7a573ae39ab05e2ce921f9bf9ba79cb9",
+      "size": [
+        1500,
+        810
+      ],
+      "dimensions": [
+        1500,
+        810
+      ],
+      "external": true
+    },
+    "now": {
+      "file": "recent.jpg",
+      "date": "Published 2011",
+      "credit": "Photographer uncredited, Seattle Now & Then",
+      "source": "https://pauldorpat.com/2011/05/21/seattle-now-then-madison-trolley-accident/",
+      "image": "https://pauldorpat.com/wp-content/uploads/2011/05/mad-trest-top-now-web11.jpg",
+      "rights": "No license stated. Local reference only.",
+      "original": "mad-trest-top-now-web11.jpg",
+      "dateBasis": "Published May 21, 2011. Capture date unspecified.",
+      "sha256": "0c7e5cdc9e7c78b478e80e94989402a8e64bd1f3ec16626f7577a44f32fc0b11",
+      "size": [
+        1300,
+        727
+      ],
+      "dimensions": [
+        1300,
+        727
+      ],
+      "external": true
+    },
+    "captions": [
+      "A streetcar approaches the wooden trestle over Madison Valley. At right, a sign reads Washington Park Apartments.",
+      "The model follows the uneven timber railings and the climb beyond the bridge. The car’s paint and the hillside houses are estimates.",
+      "The red streetcar at the foot of the hill keeps running in this imagined view. The timber deck has given way to pavement and the valley beneath it has been filled.",
+      "The repeat published in 2011 looks up the same hill from a different spot. Parked vehicles and trees line the former crossing."
+    ]
+  },
+  {
+    "id": "madrona-union",
+    "title": "34th Avenue & E Union Street",
+    "short": "Madrona",
+    "subtitle": "Looking south on 34th Avenue at the East Cherry terminus",
+    "point": [
+      -122.289334,
+      47.612797
+    ],
+    "locationNote": "Car 376 stands on 34th Avenue just south of E Union. The pin estimates the car’s position from the photograph and Paul Dorpat’s account. The East Cherry service shown here is outside the selected 1919 network.",
+    "size": [
+      1300,
+      748
+    ],
+    "distance": 18,
+    "then": {
+      "file": "archive.jpg",
+      "date": "c. 1940",
+      "credit": "Photographer unknown, Seattle Now & Then, Madrona Hub",
+      "source": "https://pauldorpat.com/2011/05/21/seattle-now-then-madison-trolley-accident/",
+      "image": "https://pauldorpat.com/wp-content/uploads/2011/05/34th-union-then-web1.jpg",
+      "rights": "Unknown. Local reference only.",
+      "item": "WordPress attachment 14023",
+      "sha256": "9a5f4760452602e683b7d86c140394c6097dd1abc4e20dc56383f2d70d680406",
+      "dimensions": [
+        1300,
+        748
+      ],
+      "external": true
+    },
+    "now": {
+      "file": "recent.jpg",
+      "date": "Published 2006",
+      "credit": "Photographer uncredited, Pacific, via Seattle Now & Then",
+      "source": "https://pauldorpat.com/archivepage/seattle-now-then-madrona-park-end-of-the-line/",
+      "image": "https://pauldorpat.com/wp-content/uploads/2011/05/union-34th-06-noweb1.jpg",
+      "rights": "Unknown. Local reference only.",
+      "item": "WordPress attachment 14025, also published as 12914",
+      "sha256": "03c6d603efb1017621d331ab9e62c8fac004793983d24835d3fff0b96aaf1389",
+      "dimensions": [
+        1400,
+        935
+      ],
+      "external": true
+    },
+    "captions": [
+      "A uniformed man crosses in front of car 376 at Madrona. Both the roof box and the East Cherry placard show route 11.",
+      "The model reconstructs the open sightlines through the tram and the barber's striped pole across 34th. Paint, dimensions and the far collector are estimates.",
+      "What if car 376 still ran here? The clapboard shops keep their bay windows. A new storefront and autumn trees borrow from the 2006 view.",
+      "A trolleybus and a station wagon share the street in this repeat, published in late 2006. Look above the shops for the projecting bay."
+    ]
+  },
+  {
+    "id": "occidental-yesler",
+    "title": "Occidental & Yesler",
+    "short": "Pioneer Square",
+    "subtitle": "The Tacoma interurban at its Seattle terminus",
+    "point": [
+      -122.332866,
+      47.60158
+    ],
+    "locationNote": "Looking south across Yesler Way. The pin estimates the parlor car’s position on Occidental Avenue South. The Tacoma interurban shared city rails with local streetcars. The nearest displayed route on Yesler is about 20 m away.",
+    "size": [
+      1600,
+      1063
+    ],
+    "distance": 35,
+    "then": {
+      "file": "archive.jpg",
+      "date": "c. 1906–1908",
+      "credit": "Photographer unknown, courtesy of Lawton Gowey",
+      "source": "https://pauldorpat.com/2012/03/17/seattle-now-then-tacoma-interurban-at-occidental/",
+      "image": "https://pauldorpat.com/wp-content/uploads/2012/03/tacoma-interurban-on-occidental-mr-then1.jpg",
+      "rights": "Seattle Now & Then published this print without a collection number or redistribution terms. Local study copy.",
+      "sha256": "7f5e753380b5791cf3064544ee11286cb1dc9fe01bbc01707fa6ffe116b3fe5b",
+      "dimensions": [
+        1600,
+        1063
+      ],
+      "external": true
+    },
+    "now": {
+      "file": "recent.jpg",
+      "date": "Jan 28, 2012",
+      "credit": "Seattle Now & Then, posted by Jean Sherrard",
+      "source": "https://pauldorpat.com/2012/03/17/seattle-now-then-tacoma-interurban-at-occidental/",
+      "image": "https://pauldorpat.com/wp-content/uploads/2012/03/tacoma-interurban-on-occidental-mr-now1.jpg",
+      "rights": "Photographer not separately credited in the caption. The post lists jrsherrard. Capture date from original EXIF and XMP. No redistribution terms given. Local study copy.",
+      "sha256": "0faf8600ed03f3c5bddd4a572f6faa2a4a4fc6ebf6871dcd00aa92713cbffc64",
+      "dimensions": [
+        1352,
+        963
+      ],
+      "external": true
+    },
+    "captions": [
+      "A crowd gathers beside the Tacoma interurban. A seat in the dark green parlor car cost an extra quarter.",
+      "The rear boards read TACOMA and PARLOR CAR. The model estimates the car’s dimensions, window trim and the positions of people behind the front row.",
+      "Imagine the interurban still calling at Occidental among the winter trees and globe lamps of 2012.",
+      "The wider January 2012 view reveals the sandstone entrance of the Interurban Building. Seattle to Tacoma service ended in 1928."
+    ]
+  },
+  {
+    "id": "queen-anne-comstock",
+    "title": "Queen Anne & Comstock",
+    "short": "Queen Anne",
+    "subtitle": "Car 314 at the top of the Counterbalance",
+    "point": [
+      -122.3566253,
+      47.6304404
+    ],
+    "locationNote": "The caption places car 314 at Comstock Street. The pin marks the intersection at the upper end of the counterbalance. The car may have stood a little farther north.",
+    "size": [
+      1000,
+      653
+    ],
+    "distance": 17.2,
+    "then": {
+      "file": "archive.jpg",
+      "date": "1940",
+      "credit": "Photographer unknown, Seattle Now & Then, Paul Dorpat",
+      "source": "https://pauldorpat.com/archivepage/seattle-now-then-the-wilhelminawinona-apartments/#attachment_21576",
+      "image": "https://i0.wp.com/pauldorpat.com/wp-content/uploads/2012/08/2-counterbalance-314-at-queen-anne-comstock-being-disconnect-fm-counterbalance-19401.jpg",
+      "rights": "No redistribution license established. For local study only.",
+      "item": "Seattle Now & Then image 21576",
+      "size": [
+        1000,
+        653
+      ],
+      "sha256": "f99813ffcc375db698419399d7658deba8b48af012b226e692717b22e3e16c93",
+      "dimensions": [
+        1000,
+        653
+      ],
+      "external": true
+    },
+    "now": {
+      "file": "recent.jpg",
+      "date": "Nov. 18, 2015",
+      "credit": "King County Department of Assessments, photographer unknown",
+      "source": "https://blue.kingcounty.com/Assessor/eRealProperty/Detail.aspx?ParcelNbr=1731800755",
+      "image": "https://blue.kingcounty.com/Assessor/eRealProperty/MediaHandler.aspx?Media=3340115",
+      "rights": "No redistribution license established. For local study only.",
+      "item": "Parcel 1731800755, building 1, image 3340115",
+      "size": [
+        400,
+        300
+      ],
+      "sha256": "22fefcabf818d885928277b5b800215d12ec088f455ee4e2ac3e1b3cdf423696",
+      "dimensions": [
+        400,
+        300
+      ],
+      "external": true
+    },
+    "captions": [
+      "An attendant disconnects West Queen Anne car 314 from the counterbalance at Comstock. The sign gives the route as 26.",
+      "The model estimates the car’s paint, the release tool and the roofs beyond Comstock. The view looks southwest across Queen Anne Avenue North.",
+      "In this imagined service, a high-visibility jacket replaces the dark uniform. Car 314 shares the block with parked sedans and the later apartments across Comstock.",
+      "The assessor’s camera turns toward the Greenwich Apartments at 1305 Queen Anne Avenue North. The first window at left also appears at the right of the streetcar photo."
+    ]
+  },
+  {
+    "id": "rainier-pilgrim",
+    "title": "Rainier Avenue S & S Pilgrim Street",
+    "short": "Rainier Beach",
+    "subtitle": "Along Lake Washington beside Collier’s Service Station",
+    "point": [
+      -122.25456,
+      47.5168
+    ],
+    "locationNote": "Approximate alignment near the meeting of Rainier Avenue South and South Pilgrim Street. The Seattle & Rainier Valley Railway ran on a separate right of way here. This pin marks the car, not a documented stop. The reference map ends its Rainier line about 1.4 km from this view.",
+    "size": [
+      3083,
+      2400
+    ],
+    "distance": 49,
+    "then": {
+      "file": "archive.jpg",
+      "date": "May 11, 1936",
+      "credit": "Courtesy of the Seattle Municipal Archives, #10358, Series 2613-07",
+      "source": "https://archives.seattle.gov/digital-collections/index.php/Detail/objects/34054",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/75/Seattle_-_streetcar_in_Rainier_Beach%2C_1936_%2849920342852%29.jpg",
+      "rights": "City of Seattle Engineering Department. Public record. The copy via Wikimedia Commons is licensed CC BY 2.0. https://creativecommons.org/licenses/by/2.0/",
+      "sha256": "b8b1f7c3945e90141ba55720da9a4dcda8ce9df0b21514d0d19b685e469b7b90",
+      "dimensions": [
+        3083,
+        2400
+      ]
+    },
+    "now": {
+      "file": "recent.jpg",
+      "date": "September 18, 2016",
+      "credit": "Joe Mabel, Wikimedia Commons, CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Seattle_-_Stone_House_Cafe,_Bar,_and_Bakery_03.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Seattle_-_Stone_House_Cafe%2C_Bar%2C_and_Bakery_03.jpg",
+      "rights": "Joe Mabel. Original photograph under CC BY-SA 4.0. https://creativecommons.org/licenses/by-sa/4.0/",
+      "sha256": "16b76080661ad2a6836d4aa387f4f0b1138f81df6795f077a3fd27784ff1fa23",
+      "dimensions": [
+        4288,
+        2848
+      ]
+    },
+    "captions": [
+      "A Seattle & Rainier Valley interurban rounds the curve above a crew filling the lakeshore. Collier’s Service Station stands at left.",
+      "The model reads the car number as 108. The Pacific Northwest Railroad Archive identifies it as 103. Paint and dimensions are estimates.",
+      "Imagine the interurban still passing the stone café today. The model keeps the curve and turns the construction strip into a lakeside path.",
+      "Joe Mabel photographed the Stone House Cafe in 2016 from a closer angle across Rainier Avenue. Look for the white trim on the stone gable."
+    ]
+  },
+  {
+    "id": "south-alki",
+    "title": "61st SW & SW Orleans",
+    "short": "South Alki",
+    "subtitle": "A tandem at the end of the Alki Point line",
+    "point": [
+      -122.4109522,
+      47.5711371
+    ],
+    "locationNote": "Paul Dorpat places the terminus at 61st and Orleans. The pin marks the west end of today's SW Orleans Street segment by the bend in 61st SW. The precise alignment of the 1909 platform is uncertain. The Alki line on the reference map ends about 800 m from this earlier terminus.",
+    "size": [
+      1200,
+      824
+    ],
+    "distance": 23.1,
+    "then": {
+      "file": "archive.jpg",
+      "date": "1909",
+      "credit": "Photographer unknown, courtesy of Old Seattle Paperworks",
+      "source": "https://pauldorpat.com/2016/06/19/seattle-now-then-the-kenney-home/",
+      "image": "https://pauldorpat.com/wp-content/uploads/2016/06/z-south-alki-trolley-stop-web.jpg",
+      "rights": "No license stated for this reproduction. Local study only.",
+      "collection": "Old Seattle Paperworks, Pike Place Market. Reproduced by Seattle Now & Then.",
+      "item": "WordPress attachment 36244",
+      "dateBasis": "Paul Dorpat, Tandem to South Alki, Pacific, August 25, 1991",
+      "originalSize": [
+        1200,
+        824
+      ],
+      "sha256": "c129575a9211f8a9d3f87c9cd57fc059279edfde7ef938aa0e6a42c383d4a274",
+      "dimensions": [
+        1200,
+        824
+      ],
+      "external": true
+    },
+    "now": {
+      "file": "recent.png",
+      "date": "Published 1991",
+      "credit": "Paul Dorpat, Pacific, The Seattle Times",
+      "source": "https://pauldorpat.com/2016/06/19/seattle-now-then-the-kenney-home/#attachment_36245",
+      "image": "https://pauldorpat.com/wp-content/uploads/2016/06/z-south-alki-trolley-station-web.jpg",
+      "rights": "No license stated for the photograph or publication scan. Local study only.",
+      "collection": "Seattle Now & Then, The Kenney Home, June 19, 2016",
+      "item": "WordPress attachment 36245",
+      "dateBasis": "Tandem to South Alki first ran August 25, 1991. Capture date unknown.",
+      "originalSize": [
+        796,
+        1518
+      ],
+      "cropXYWH": [
+        28,
+        542,
+        541,
+        370
+      ],
+      "sha256": "92fa27d199a03fc86dc0b47d64c3b193403f25cb00897f48071be77d81a0c908",
+      "sourceSha256": "06759b07f86696d275c0373a53ccd1dc3e86151ca1af81182d3850392edc0c80",
+      "dimensions": [
+        541,
+        370
+      ],
+      "external": true
+    },
+    "captions": [
+      "At South Alki in 1909, motor car 541 waits with trailer 269. The extra car carried passengers on busy beach runs.",
+      "The model follows the center entrances, high roof windows and wire basket on 541. The paint colors and hillside are estimates.",
+      "What if the tandem still ran? The shelter gives way to a sidewalk, with a row of cottages and a white fence across the tracks.",
+      "Paul Dorpat’s repeat, published in 1991, shows the cottages and paved street. This view comes from a newspaper scan."
+    ]
+  },
+  {
+    "id": "ave",
+    "title": "University Way",
+    "short": "The Ave",
+    "subtitle": "Car 511 heading south on the 4300 block",
+    "point": [
+      -122.313162,
+      47.660447
+    ],
+    "locationNote": "Looking north on University Way NE. The pin approximates the position of car 511 between NE 43rd and NE 45th streets. The photograph postdates the 1919 map.",
+    "osmNode": 4696658397,
+    "size": [
+      1280,
+      768
+    ],
+    "distance": 16.5,
+    "then": {
+      "file": "archive.jpg",
+      "date": "c. 1939",
+      "credit": "Photographer unknown, courtesy of Lawton Gowey",
+      "source": "https://pauldorpat.com/2018/03/10/seattle-now-then-the-ave-trolley-ca-1939/",
+      "image": "https://pauldorpat.com/wp-content/uploads/2018/03/AVE-TROLLEY-Ca.-1939-then.jpeg",
+      "rights": "No reuse license verified. Keep local.",
+      "item": "WordPress attachment 41317",
+      "dateBasis": "Paul Dorpat dates the photograph to about 1939, before crews removed the rails in 1940.",
+      "publication": "Seattle Now & Then",
+      "published": "2018-03-10",
+      "collection": "Courtesy of Lawton Gowey",
+      "photographer": null,
+      "attributionNote": "Dorpat suggests James Turner or Lawton Gowey as possible photographers. Neither attribution is confirmed.",
+      "originalFilename": "AVE-TROLLEY-Ca.-1939-then.jpeg",
+      "dimensions": [
+        1280,
+        768
+      ],
+      "sha256": "bf245d319db2294731af6199b65508bffc2bb7488b6d871bf14a1ac6a519e5e8",
+      "dateType": "capture",
+      "external": true
+    },
+    "now": {
+      "file": "recent.jpg",
+      "date": "2018",
+      "credit": "Jean Sherrard",
+      "source": "https://pauldorpat.com/2018/03/10/seattle-now-then-the-ave-trolley-ca-1939/",
+      "image": "https://pauldorpat.com/wp-content/uploads/2018/03/AVE-TROLLEY-now.jpeg",
+      "rights": "The JPEG identifies Jean Sherrard as copyright holder. No reuse license verified. Keep local.",
+      "item": "WordPress attachment 41318",
+      "dateBasis": "Publication year. The JPEG and article identify the photographer but give no exact exposure date.",
+      "publication": "Seattle Now & Then",
+      "published": "2018-03-10",
+      "originalFilename": "AVE-TROLLEY-now.jpeg",
+      "dimensions": [
+        1280,
+        872
+      ],
+      "sha256": "19ba3c76dab8c179bdf3a29481df939a5dce0b15688f1f5218b378f2aadbf37a",
+      "photographer": "Jean Sherrard",
+      "dateType": "publication",
+      "external": true
+    },
+    "captions": [
+      "Car 511 heads south past the bookshops between NE 43rd and NE 45th. Its signs read 15 and Broadway.",
+      "Built in St. Louis in 1906, car 511 could run from either end. The model estimates the paint colors, street depth and distant shop details.",
+      "What if car 511 still passed the University Book Store? The model keeps the tracks and borrows the storefronts and flowering trees from the later photograph.",
+      "Jean Sherrard’s photograph, published in 2018, shows a route 73 bus beside the University Book Store. The rails came out in 1940."
+    ]
+  },
+  {
+    "id": "wallingford",
+    "title": "45th & Meridian",
+    "short": "Wallingford",
+    "subtitle": "Car 702 heading west on N 45th Street",
+    "point": [
+      -122.3337285,
+      47.6613657
+    ],
+    "locationNote": "Looking northeast across Meridian Avenue N and N 45th Street toward the A&P. Car 702 faces west. The photograph postdates the 1919 map.",
+    "osmNode": 53185828,
+    "size": [
+      1500,
+      955
+    ],
+    "distance": 19,
+    "then": {
+      "file": "archive.jpg",
+      "date": "1938–40",
+      "credit": "Photographer unknown, courtesy of Lawton Gowey",
+      "source": "https://pauldorpat.com/2011/10/08/seattle-now-then-section-lines-on-wallingford-hill/",
+      "image": "https://pauldorpat.com/wp-content/uploads/2011/10/45-meridian-w-trolley-then-mr1.jpg",
+      "rights": "No reuse license verified. Keep local.",
+      "item": "WordPress attachment 16239",
+      "dateBasis": "Paul Dorpat brackets the photograph with the A&P opening on March 11, 1938 and the end of Meridian streetcar service on May 5, 1940.",
+      "publication": "Seattle Now & Then",
+      "published": "2011-10-08",
+      "collection": "Courtesy of Lawton Gowey",
+      "photographer": null,
+      "attributionNote": "Dorpat suggests that Gowey’s father may have taken the photograph. He does not confirm an attribution.",
+      "originalFilename": "45-meridian-w-trolley-then-mr1.jpg",
+      "dimensions": [
+        1500,
+        955
+      ],
+      "sha256": "117b5538381aceba7687bc5279c76b16928547ee5d3df304e1df615f3f887e4d",
+      "dateType": "capture",
+      "external": true
+    },
+    "now": {
+      "file": "recent.jpg",
+      "date": "2011",
+      "credit": "Paul Dorpat",
+      "source": "https://pauldorpat.com/2011/10/08/seattle-now-then-section-lines-on-wallingford-hill/",
+      "image": "https://pauldorpat.com/wp-content/uploads/2011/10/45th-meridian-nowmr21.jpg",
+      "rights": "No reuse license verified. Keep local.",
+      "item": "WordPress attachment 16238",
+      "dateBasis": "Publication year. Dorpat identifies himself as the photographer but gives no exact exposure date.",
+      "publication": "Seattle Now & Then",
+      "published": "2011-10-08",
+      "originalFilename": "45th-meridian-nowmr21.jpg",
+      "dimensions": [
+        1500,
+        1141
+      ],
+      "sha256": "34500a593d920278661153c7c5669c0976aa7b36a1e8d3a2f143b723d45d5d30",
+      "photographer": "Paul Dorpat",
+      "dateType": "publication",
+      "external": true
+    },
+    "captions": [
+      "Car 702 stops outside the A&P. The photograph falls between the market’s opening in March 1938 and the end of Meridian streetcar service in May 1940.",
+      "Built in Cincinnati in 1913, car 702 measured just over 49 feet from light to light. The model estimates the paint colors and grocery displays.",
+      "The model brings car 702 back in place of the route 44 trolleybus. Above the coffee shop’s striped awnings, the old market’s terra-cotta trim survives.",
+      "Paul Dorpat’s photograph, published in 2011, shows a route 44 trolleybus bound for Ballard. Tully’s Coffee occupies the old market corner."
+    ]
+  }
+]

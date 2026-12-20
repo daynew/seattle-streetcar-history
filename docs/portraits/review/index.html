@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Making Then and Now · Seattle Streetcar History</title>
+<style>
+@font-face{font-family:Inter;src:url(../../inter.woff2)}
+*{box-sizing:border-box}body{margin:0 auto;background:#faf8f2;color:#252921;max-width:1040px;padding:38px 5% 80px;font:16px/1.58 Inter,system-ui,sans-serif}
+h1,h2,h3{font:normal 42px/1.05 Georgia;letter-spacing:-.04em;margin:1em 0 .4em}
+h1{font-size:clamp(48px,7vw,80px);margin:.48em 0 .35em}
+h2{font-size:34px}h3{font-size:26px}a{color:#aa2c16;text-underline-offset:3px}
+p{max-width:74ch}p,ul{color:#41473f}p.intro{font-size:19px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:650;text-decoration:none;font-size:.86em}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:36px}.grid img{width:100%;height:auto;display:block;margin-bottom:8px;border-radius:8px;aspect-ratio:1.6;object-fit:cover}
+.grid a{font-weight:630;text-decoration:none}.grid span,small{display:block;color:#64665d;font-size:13px;font-weight:450}
+.actions{display:flex;gap:8px;flex-wrap:wrap}.actions a{padding:9px 14px;color:white;border:1px solid #b22e18;background:#b22e18;border-radius:6px;text-decoration:none;font-size:14px;font-weight:580}
+.actions a+a{color:#9f2d1b;background:transparent}
+table{font-size:14px;border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+td,th{border-bottom:1px solid #d6d3c7;text-align:right;padding:10px 4px}th{font-size:12px;color:#605f54}
+td:first-child,th:first-child{text-align:left}
+summary{cursor:pointer;color:#a42c16;margin:14px 0}
+details{font-size:14px}details table{font-size:13px}
+hr{border:0;border-top:1px solid #dedbce;margin:2em 0}
+@media(max-width:620px){.grid{grid-template-columns:1fr}body{padding-top:20px}td,th{font-size:12px}h2{font-size:29px}.intro{font-size:16px!important}}
+</style>
+<a class="brand" href="../../"><img src="../../car.svg" width="54" alt="">Seattle Streetcar History</a>
+<h1>Making Then and Now</h1>
+<p class="intro">How closely can a handmade 3D street match a photograph? We tested the First and Pike method on two more Seattle streetcars, then measured what shifted.</p>
+<div class="actions"><a href="then-and-now.zip" download>Download the skill</a><a href="landmarks.html">Measure landmarks</a><a href="models.zip" download>Model source &amp; results</a></div>
+<div class="grid">
+<a href="../?scene=wallingford#compare"><img src="../wallingford/old.png" alt="Model of orange car 702 outside the A&P">Wallingford →<span>N 45th Street at Meridian · 1938–40</span></a>
+<a href="../?scene=ave#compare"><img src="../ave/old.png" alt="Model of car 511 approaching the photographer on the Ave">The Ave →<span>University Way NE · circa 1939</span></a>
+</div>
+<h2>What we learned at First and Pike</h2>
+<p>Cropping aligned a few buildings but left objects at other distances out of place. We rebuilt the street in depth, kept the same camera for both models and let only the final photograph change viewpoint. The <a href="../../then-and-now.html#first-and-pike">First and Pike comparison</a> also showed how easily a change of tenant can turn into an invented demolition. Each new scene now starts with a list of what survives and what changes.</p>
+<p>For Wallingford, the market becomes a coffee shop under the same decorated parapet. On University Way the bookshop remains, while contemporary trees, vehicles and signs reshape the street. Both imagined views substitute a historic streetcar for the bus in the repeat photograph.</p>
+<h2>How the test worked</h2>
+<p>Two agents started from different photographs with access to the original modeling helpers. Two fresh agents revised their editable models. Another reader chose landmarks from the photographs and measured them on the renders. All used the same model family. Reviewers worked in separate contexts and saw a summary of the earlier project, with long logs and unrelated work omitted.</p>
+<p>The first draft required a shared camera, four views and separate validation points. The next added pixel profiles. Further revisions added object-by-object repairs, a two-dimensional measurement tool and browser tests. Feedback was part of the process. These results describe two supervised builds.</p>
+<h2>What the numbers mean</h2>
+<p>The target was two pixels at the original resolution. Each distance combines horizontal and vertical error. Missing features count against the total. Medians and maxima use visible points only. Some soft edges have an uncertainty of one to three pixels, so decimal places describe the calculation, not the accuracy of the photograph.</p>
+<div id="results"></div>
+<h2>Checks beyond the photograph</h2>
+<p>We compared the cameras saved in Blender and tested each map, all four slider positions, three midpoints, keyboard controls, rotation and a missing 3D download. The browser checks covered widths of 320, 390, 844 and 1440 pixels. The nine-region test measures movement when a rendered still switches to interactive geometry. A different lighting model in the browser changes color and shadows.</p>
+<p id="continuity"></p>
+<h2>Sources and limits</h2>
+<p>The archive photographs are courtesy of Lawton Gowey. <a href="https://pauldorpat.com/2011/10/08/seattle-now-then-section-lines-on-wallingford-hill/">Paul Dorpat’s Wallingford account</a> dates car 702’s visit between the market opening and the line’s closure. Dorpat’s repeat was published in 2011. <a href="https://pauldorpat.com/2018/03/10/seattle-now-then-the-ave-trolley-ca-1939/">The Ave account</a> places route 15 car 511 on the 4300 block around 1939. Jean Sherrard’s repeat was published in 2018.</p>
+<p>The map uses the project’s 1919 network for context. <a href="https://www.openstreetmap.org/node/53185828">45th and Meridian</a> is a street intersection. <a href="https://www.openstreetmap.org/node/4696658397">The Ave pin</a> approximates the block, not a verified boarding location. Colors, obscured buildings, lettering, some vehicle details, pedestrians and depths are interpretations. Repeat photos are dated by publication. No rights for public redistribution of the photos were established. They remain outside the download packages.</p>
+<details><summary>Reflection decisions and remaining work</summary>
+<p>Three review passes identified the need to separate fit from validation, document permitted changes and apply the camera exception only to the real repeat. Duplicate suggestions were combined. Site-specific file names and one-off operating details were excluded from the general rules. The skill now exports shared camera data, measures the switch to orbit and checks pin proximity against expected lines.</p>
+<p>Future work includes testing other camera types and independent model families, checking line simplification against all historical intersections during map generation, and obtaining redistribution terms before publishing the photographs. No changes to the pstack distribution or public site were needed.</p></details>
+<script type="module">
+const report=await fetch('./results.json').then(r=>r.json())
+const fmt=x=>x==null?'Unresolved':Number(x).toFixed(2)
+for (const scene of report.scenes){
+ const div=document.createElement('section')
+ div.innerHTML='<h3>'+scene.name+'</h3><table><thead><tr><th>Reading</th><th>Within 2 px</th><th>Median</th><th>Max</th></tr></thead><tbody></tbody></table>'
+ for(const row of scene.readings){
+   const tr=div.querySelector('tbody').insertRow()
+   for(const value of [row.title,row.pass+'/'+row.points.length,fmt(row.median),fmt(row.max)])tr.insertCell().textContent=value
+   const detail=document.createElement('details')
+   detail.innerHTML='<summary>'+row.title+' · individual measurements</summary><table><thead><tr><th>Feature</th><th>Archive</th><th>Model</th><th>Error</th></tr></thead><tbody></tbody></table>'
+   for(const [name,a,b,d] of row.points){
+     const item=detail.querySelector('tbody').insertRow()
+     for(const v of [name,a.join(', '),b?b.join(', '):'—',fmt(d)])item.insertCell().textContent=v
+   }
+   div.append(detail)
+ }
+ const p=document.createElement('p')
+ p.textContent=scene.note
+ div.append(p)
+ document.getElementById('results').append(div)
+}
+document.getElementById('continuity').textContent=report.continuity
+</script>
+</html>

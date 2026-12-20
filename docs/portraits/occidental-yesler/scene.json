@@ -1,0 +1,50 @@
+{
+  "id": "occidental-yesler",
+  "title": "Occidental & Yesler",
+  "short": "Pioneer Square",
+  "subtitle": "The Tacoma interurban at its Seattle terminus",
+  "point": [
+    -122.332866,
+    47.60158
+  ],
+  "locationNote": "Looking south across Yesler Way. The pin estimates the parlor car’s position on Occidental Avenue South. The Tacoma interurban shared city rails with local streetcars. The nearest displayed route on Yesler is about 20 m away.",
+  "size": [
+    1600,
+    1063
+  ],
+  "distance": 35,
+  "then": {
+    "file": "archive.jpg",
+    "date": "c. 1906–1908",
+    "credit": "Photographer unknown, courtesy of Lawton Gowey",
+    "source": "https://pauldorpat.com/2012/03/17/seattle-now-then-tacoma-interurban-at-occidental/",
+    "image": "https://pauldorpat.com/wp-content/uploads/2012/03/tacoma-interurban-on-occidental-mr-then1.jpg",
+    "rights": "Seattle Now & Then published this print without a collection number or redistribution terms. Local study copy.",
+    "sha256": "7f5e753380b5791cf3064544ee11286cb1dc9fe01bbc01707fa6ffe116b3fe5b",
+    "dimensions": [
+      1600,
+      1063
+    ],
+    "external": true
+  },
+  "now": {
+    "file": "recent.jpg",
+    "date": "Jan 28, 2012",
+    "credit": "Seattle Now & Then, posted by Jean Sherrard",
+    "source": "https://pauldorpat.com/2012/03/17/seattle-now-then-tacoma-interurban-at-occidental/",
+    "image": "https://pauldorpat.com/wp-content/uploads/2012/03/tacoma-interurban-on-occidental-mr-now1.jpg",
+    "rights": "Photographer not separately credited in the caption. The post lists jrsherrard. Capture date from original EXIF and XMP. No redistribution terms given. Local study copy.",
+    "sha256": "0faf8600ed03f3c5bddd4a572f6faa2a4a4fc6ebf6871dcd00aa92713cbffc64",
+    "dimensions": [
+      1352,
+      963
+    ],
+    "external": true
+  },
+  "captions": [
+    "A crowd gathers beside the Tacoma interurban. A seat in the dark green parlor car cost an extra quarter.",
+    "The rear boards read TACOMA and PARLOR CAR. The model estimates the car’s dimensions, window trim and the positions of people behind the front row.",
+    "Imagine the interurban still calling at Occidental among the winter trees and globe lamps of 2012.",
+    "The wider January 2012 view reveals the sandstone entrance of the Interurban Building. Seattle to Tacoma service ended in 1928."
+  ]
+}

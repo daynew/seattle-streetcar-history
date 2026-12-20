@@ -1,0 +1,60 @@
+{
+  "id": "queen-anne-comstock",
+  "title": "Queen Anne & Comstock",
+  "short": "Queen Anne",
+  "subtitle": "Car 314 at the top of the Counterbalance",
+  "point": [
+    -122.3566253,
+    47.6304404
+  ],
+  "locationNote": "The caption places car 314 at Comstock Street. The pin marks the intersection at the upper end of the counterbalance. The car may have stood a little farther north.",
+  "size": [
+    1000,
+    653
+  ],
+  "distance": 17.2,
+  "then": {
+    "file": "archive.jpg",
+    "date": "1940",
+    "credit": "Photographer unknown, Seattle Now & Then, Paul Dorpat",
+    "source": "https://pauldorpat.com/archivepage/seattle-now-then-the-wilhelminawinona-apartments/#attachment_21576",
+    "image": "https://i0.wp.com/pauldorpat.com/wp-content/uploads/2012/08/2-counterbalance-314-at-queen-anne-comstock-being-disconnect-fm-counterbalance-19401.jpg",
+    "rights": "No redistribution license established. For local study only.",
+    "item": "Seattle Now & Then image 21576",
+    "size": [
+      1000,
+      653
+    ],
+    "sha256": "f99813ffcc375db698419399d7658deba8b48af012b226e692717b22e3e16c93",
+    "dimensions": [
+      1000,
+      653
+    ],
+    "external": true
+  },
+  "now": {
+    "file": "recent.jpg",
+    "date": "Nov. 18, 2015",
+    "credit": "King County Department of Assessments, photographer unknown",
+    "source": "https://blue.kingcounty.com/Assessor/eRealProperty/Detail.aspx?ParcelNbr=1731800755",
+    "image": "https://blue.kingcounty.com/Assessor/eRealProperty/MediaHandler.aspx?Media=3340115",
+    "rights": "No redistribution license established. For local study only.",
+    "item": "Parcel 1731800755, building 1, image 3340115",
+    "size": [
+      400,
+      300
+    ],
+    "sha256": "22fefcabf818d885928277b5b800215d12ec088f455ee4e2ac3e1b3cdf423696",
+    "dimensions": [
+      400,
+      300
+    ],
+    "external": true
+  },
+  "captions": [
+    "An attendant disconnects West Queen Anne car 314 from the counterbalance at Comstock. The sign gives the route as 26.",
+    "The model estimates the car’s paint, the release tool and the roofs beyond Comstock. The view looks southwest across Queen Anne Avenue North.",
+    "In this imagined service, a high-visibility jacket replaces the dark uniform. Car 314 shares the block with parked sedans and the later apartments across Comstock.",
+    "The assessor’s camera turns toward the Greenwich Apartments at 1305 Queen Anne Avenue North. The first window at left also appears at the right of the streetcar photo."
+  ]
+}

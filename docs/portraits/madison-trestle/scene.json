@@ -1,0 +1,62 @@
+{
+  "id": "madison-trestle",
+  "title": "E Madison St & 29th Ave E",
+  "short": "Madison Valley",
+  "subtitle": "Looking northeast across the Madison Street trestle",
+  "point": [
+    -122.29527,
+    47.6241
+  ],
+  "locationNote": "Approximate western approach, just east of 29th on East Madison Street. The car is near the opposite end of the trestle. This pin marks the view, not a documented stop.",
+  "size": [
+    1500,
+    810
+  ],
+  "distance": 10,
+  "then": {
+    "file": "archive.jpg",
+    "date": "c. 1915",
+    "credit": "Photographer unknown, courtesy of Lawton Gowey via Seattle Now & Then",
+    "source": "https://pauldorpat.com/2011/05/21/seattle-now-then-madison-trolley-accident/",
+    "image": "https://pauldorpat.com/wp-content/uploads/2011/05/mad-testle-top-then-web1.jpg",
+    "rights": "No license stated. Local reference only.",
+    "original": "mad-testle-top-then-web1.jpg",
+    "dateBasis": "Undated. Paul Dorpat identifies the apartments at right as built in 1914 and suggests the view may be from shortly thereafter.",
+    "sha256": "96327beb0381c316e3c6af93fabc7c7a7a573ae39ab05e2ce921f9bf9ba79cb9",
+    "size": [
+      1500,
+      810
+    ],
+    "dimensions": [
+      1500,
+      810
+    ],
+    "external": true
+  },
+  "now": {
+    "file": "recent.jpg",
+    "date": "Published 2011",
+    "credit": "Photographer uncredited, Seattle Now & Then",
+    "source": "https://pauldorpat.com/2011/05/21/seattle-now-then-madison-trolley-accident/",
+    "image": "https://pauldorpat.com/wp-content/uploads/2011/05/mad-trest-top-now-web11.jpg",
+    "rights": "No license stated. Local reference only.",
+    "original": "mad-trest-top-now-web11.jpg",
+    "dateBasis": "Published May 21, 2011. Capture date unspecified.",
+    "sha256": "0c7e5cdc9e7c78b478e80e94989402a8e64bd1f3ec16626f7577a44f32fc0b11",
+    "size": [
+      1300,
+      727
+    ],
+    "dimensions": [
+      1300,
+      727
+    ],
+    "external": true
+  },
+  "captions": [
+    "A streetcar approaches the wooden trestle over Madison Valley. At right, a sign reads Washington Park Apartments.",
+    "The model follows the uneven timber railings and the climb beyond the bridge. The car’s paint and the hillside houses are estimates.",
+    "The red streetcar at the foot of the hill keeps running in this imagined view. The timber deck has given way to pavement and the valley beneath it has been filled.",
+    "The repeat published in 2011 looks up the same hill from a different spot. Parked vehicles and trees line the former crossing."
+  ]
+}

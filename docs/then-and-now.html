@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Streetcars, then and now | Seattle Streetcar History</title>
+<link rel="icon" href="tram.svg">
+<link rel="stylesheet" href="photos.css?v=8">
+</head>
+<body>
+<main>
+  <svg id="map" aria-label="Seattle streetcar routes in 1919">
+    <g id="world">
+      <image href="osm.svg" x="-28000" y="-23500" width="51000" height="48500"/>
+      <g id="water"></g><g id="streets"></g><g id="tracks"></g><g id="stations"></g><g id="labels"></g>
+    </g>
+    <g id="leaders" aria-hidden="true"></g>
+  </svg>
+  <div id="markers"></div>
+  <aside class="panel">
+    <a class="home" href="./"><img width="48" src="car.svg" alt="">Seattle Streetcar History</a>
+    <h1>Streetcars, then and now</h1>
+    <p>Choose a photo to compare past and present. The lines show selected 1919 routes. Photos span other years and services.</p>
+    <div class="list-heading"><strong id="count" role="status">Loading photographs…</strong>
+      <a href="streetcar-sources.html">Photo archive</a>
+      <button id="expand" aria-expanded="false" aria-controls="directory">Show all</button>
+    </div>
+    <div id="directory" role="group" aria-label="Photograph locations"></div>
+  </aside>
+  <div class="tools">
+    <button id="in" aria-label="Zoom in">+</button><button id="out" aria-label="Zoom out">−</button>
+    <button id="reset" aria-label="Fit all photographs"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="2"/><path d="M12 1v4m0 14v4M1 12h4m14 0h4"/></svg></button>
+  </div>
+  <div class="credit"><span id="scale"></span><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a></div>
+</main>
+<dialog aria-labelledby="location">
+  <header>
+    <div><h2 id="location"></h2><p></p></div>
+    <button id="close" aria-label="Return to map"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+  </header>
+  <div id="photo" aria-label="Streetcars through time">
+    <img id="archive" alt="">
+    <img id="old" alt="">
+    <img id="modern" alt="">
+    <img id="recent" alt="">
+    <button id="orbit"><svg viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5m-9 5v10"/></svg><span>Explore in 3D</span></button>
+    <span id="hint" hidden></span>
+  </div>
+  <footer>
+    <div id="player">
+      <button id="run" aria-label="Play transition" disabled><svg viewBox="0 0 24 24"><path d="M6 4v16l14-8Z"/></svg></button>
+      <div class="timeline">
+        <input type="range" min="0" max="300" value="0" id="amount" aria-label="Scene transition" disabled>
+        <nav aria-label="Jump to scene">
+          <button data-stage="0"><span>photo</span></button>
+          <button data-stage="100"><span>model</span></button>
+          <button data-stage="200"><span>imagined</span></button>
+          <button data-stage="300"><span>photo</span></button>
+        </nav>
+      </div>
+    </div>
+    <div class="details">
+      <p id="caption" aria-live="polite">Loading the photographs and models…</p>
+    </div>
+    <small>
+      <span>Then<span id="thenDate"></span> <a id="thenCredit" target="_blank" rel="noopener"></a></span>
+      <span>Now<span id="nowDate"></span> <a id="nowCredit" target="_blank" rel="noopener"></a></span>
+      <span class="files">Blender files <a id="thenFile" download>Historical</a> · <a id="nowFile" download>Imagined</a></span>
+    </small>
+    <details><summary>Map location</summary><p id="note"></p></details>
+  </footer>
+</dialog>
+<script type="module" src="atlas.js?v=8"></script>
+</body>
+</html>

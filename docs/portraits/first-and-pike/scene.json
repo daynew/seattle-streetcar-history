@@ -1,0 +1,75 @@
+{
+  "id": "first-and-pike",
+  "title": "First & Pike",
+  "short": "First & Pike",
+  "subtitle": "Looking northeast along First Avenue",
+  "point": [
+    -122.3400015,
+    47.6088449
+  ],
+  "locationNote": "First Avenue at Pike Street, beside Pike Place Market. The photograph shows streetcars in traffic. It does not establish a boarding stop.",
+  "osmNode": 53142964,
+  "size": [
+    835,
+    581
+  ],
+  "distance": 26.014,
+  "then": {
+    "file": "first-and-pike-1919.jpg",
+    "date": "1919",
+    "credit": "Webster & Stevens, MOHAI",
+    "source": "https://digitalcollections.lib.washington.edu/digital/collection/imlsmohai/id/6183",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Traffic_at_First_and_Pike%2C_1919_%28MOHAI_6183%29.jpg",
+    "rights": "MOHAI states All Rights Reserved. Wikimedia Commons marks the photograph public domain in the United States. Redistribution has not been cleared.",
+    "item": "1983.10.8580",
+    "dateBasis": "MOHAI dates the original glass negative to 1919.",
+    "repository": "Museum of History & Industry, Seattle",
+    "collection": "PEMCO Webster & Stevens Collection",
+    "creditLine": "PEMCO Webster & Stevens Collection, Museum of History & Industry, Seattle; All Rights Reserved",
+    "reproductionSource": "https://commons.wikimedia.org/wiki/File:Traffic_at_First_and_Pike,_1919_(MOHAI_6183).jpg",
+    "archiveImage": "https://digitalcollections.lib.washington.edu/digital/api/collection/imlsmohai/id/6183/download",
+    "digitalItem": "imlsmohai 6183",
+    "photographerReference": "W&S 74,857",
+    "crop": [
+      20,
+      100,
+      835,
+      581
+    ],
+    "originalFilename": "Traffic_at_First_and_Pike,_1919_(MOHAI_6183).jpg",
+    "dimensions": [
+      875,
+      700
+    ],
+    "sha256": "d73bb15ade2b26a44941ae7458d21d729b65b8e7d9ee6640714b33624299850b",
+    "photographer": "Webster & Stevens",
+    "dateType": "capture"
+  },
+  "now": {
+    "file": "pike-2023.jpg",
+    "date": "2023",
+    "credit": "Jean Sherrard",
+    "source": "https://pauldorpat.com/2023/12/07/seattle-now-then-streetcars-at-first-and-pike-1919/",
+    "image": "https://i0.wp.com/pauldorpat.com/wp-content/uploads/2023/12/NT-First-Avenue-Streetcars-NOW.jpeg?ssl=1",
+    "rights": "No reuse license verified. Keep local.",
+    "item": "WordPress attachment 75898",
+    "dateBasis": "The December 2023 article dates this view to early November. The year follows the publication context.",
+    "publication": "Seattle Now & Then",
+    "published": "2023-12-07",
+    "originalFilename": "NT-First-Avenue-Streetcars-NOW.jpeg",
+    "dimensions": [
+      1280,
+      887
+    ],
+    "sha256": "875385148f19d07512d8a598ef547c0d37e12610e2a97181e85e7d94fde95dae",
+    "photographer": "Jean Sherrard",
+    "dateType": "capture",
+    "external": true
+  },
+  "captions": [
+    "Streetcars 530 and 370 share First Avenue with a line of automobiles as pedestrians cross toward Pike Place Market.",
+    "The Statue of Liberty marks the Liberty Theatre on the right. The model estimates the colors and the details of the crowd.",
+    "What if streetcars still ran here in 2023? The model keeps the 1919 tracks and cars beneath a skyline of glass towers.",
+    "Jean Sherrard photographed the crossing from the HistoryLink office in early November 2023. Pedestrians still cross the brick paving, but the rails are gone."
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "cowen-park",
+  "title": "Cowen Park at Ravenna Boulevard",
+  "short": "Cowen Park",
+  "subtitle": "Looking northeast from University Way toward the 15th Avenue crossing",
+  "point": [
+    -122.3130195,
+    47.671175
+  ],
+  "locationNote": "Park entrance at the north end of University Way, where Cowen Place meets NE Ravenna Boulevard. OSM node 59596694 marks the bend. The Eastlake car is farther along the track. The pin does not identify a boarding stop. The map’s selected 1919 routes end about 300 m short of this view.",
+  "size": [
+    1600,
+    918
+  ],
+  "distance": 26,
+  "then": {
+    "file": "archive.jpg",
+    "date": "Probably late 1909",
+    "credit": "Asahel Curtis studio, courtesy of Clarence Brannman via Paul Dorpat",
+    "source": "https://pauldorpat.com/2009/08/02/cowen-park-portal/",
+    "image": "https://i0.wp.com/pauldorpat.com/wp-content/uploads/2009/08/cowen-pk-entre-then-web1.jpg",
+    "rights": "No license stated for this reproduction. Local study only.",
+    "size": [
+      1600,
+      918
+    ],
+    "sha256": "15821b1beeb7bca62b0d30c8c405c8a19d41628ecd3ac8169da1a77020e0da0b",
+    "item": "Seattle Now & Then attachment 4021. Studio negative number omitted.",
+    "dateBasis": "Dorpat places the negative near the end of the studio's 1909 sequence.",
+    "dimensions": [
+      1600,
+      918
+    ],
+    "external": true
+  },
+  "now": {
+    "file": "recent.jpg",
+    "date": "2003",
+    "credit": "Photographer uncredited, Paul Dorpat’s Seattle Now & Then",
+    "source": "https://pauldorpat.com/2009/08/02/cowen-park-portal/",
+    "image": "https://i0.wp.com/pauldorpat.com/wp-content/uploads/2009/08/cowen-pk-entre-now-web1.jpg",
+    "rights": "No reproduction license stated. Local study only.",
+    "size": [
+      1600,
+      1140
+    ],
+    "sha256": "168be844a7201a6724c713db637f92a01fb3678c96b13d8bd87ef9938d0e8e31",
+    "item": "Seattle Now & Then attachment 4022",
+    "dateBasis": "The repeat accompanied the June 8, 2003 Sunday Times feature. The online essay appeared in 2009.",
+    "dimensions": [
+      1600,
+      1140
+    ],
+    "external": true
+  },
+  "captions": [
+    "An Eastlake trolley rounds the curve beside Cowen Park’s log gateway. Three people wait by the dirt road.",
+    "The model follows the curve past the timber shelter. The colors and the car number, provisionally read as 371, are estimates.",
+    "What if the rails stayed? The trolley shares the paved bend with parked cars, beside the newer stone gate and spring flowers.",
+    "The 2003 repeat shows pedestrians crossing Ravenna Boulevard. Stone pillars have replaced the log roof and fence."
+  ]
+}

@@ -1,0 +1,106 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Then and Now · Landmark measurements</title>
+<style>
+body{margin:2em auto;padding:0 1em;max-width:1120px;font:16px/1.45 system-ui;background:#faf8f3;color:#222}
+h1{font:2.3em Georgia}button,input,select{font:inherit}button,select{background:white;border:1px solid #ccc;border-radius:6px;padding:.4em}
+button:enabled{cursor:pointer;color:#932511}section{display:grid;grid-template-columns:1fr 1fr;gap:1em;margin:1em 0}
+canvas{display:block;width:100%;margin-top:.6em;background:#ddd;cursor:crosshair;touch-action:manipulation}
+label{display:block}input{max-width:100%}pre{overflow:auto}#message{color:#81311d}#name{width:min(100%,400px)}
+@media(max-width:620px){section{grid-template-columns:1fr}}
+</style>
+<h1>Landmark measurements</h1>
+<p>Open the original at left. Give each feature a precise name and click its location. Save a reference before fitting. Use the same size render for the second pass. Only the active render pick is editable after locking the reference. Files stay in your browser.</p>
+<label>Restore reference or results <input type="file" id="restore" accept=".json"></label>
+<section>
+<div><label>Reference <input type="file" id="ref" accept="image/*"></label><canvas id="left"></canvas></div>
+<div><label>Rendered frame <input type="file" id="render" accept="image/*" disabled></label><canvas id="right"></canvas></div>
+</section>
+<div id="controls"><input id="name" placeholder="Feature name and exact corner or center" aria-label="Feature"><button id="undo">Undo last pick</button> <button id="freeze">Lock and save reference</button></div>
+<div id="measure" hidden><select id="pick" aria-label="Active landmark"></select> <button id="clear">Mark unresolved</button> <button id="save">Save results</button></div>
+<p><button id="zoom">Inspect center at 8×</button> <span id="message" role="status"></span></p>
+<pre id="table"></pre>
+<script type="module">
+const $=id=>document.getElementById(id)
+const views=[$('left'),$('right')]
+let doc={size:null,points:[]},locked=false,images=[],zoom=false,center
+function msg(s){$('message').textContent=s}
+function selected(){return doc.points[$('pick').selectedIndex]}
+function draw(){
+ const focus=locked?selected()?.[1]:center
+ views.forEach((canvas,i)=>{
+   if(!images[i])return
+   const [w,h]=doc.size
+   const close=zoom&&focus
+   canvas.width=close?512:w;canvas.height=close?512:h
+   const g=canvas.getContext('2d')
+   g.imageSmoothingEnabled=false
+   if(close){g.translate(256,256);g.scale(8,8);g.translate(-focus[0],-focus[1])}
+   g.drawImage(images[i],0,0)
+   const r=close?1.8:w/120
+   for(const row of doc.points){
+     if(!row[i+1]||locked&&row!==selected())continue
+     const [x,y]=row[i+1]
+     g.lineWidth=r/4;g.strokeStyle='#ff523e'
+     g.beginPath();g.arc(x,y,r,0,Math.PI*2);g.stroke()
+   }
+ })
+ $('table').textContent=doc.points.map(([name,[x,y],b])=>name+'   '+[x,y]+' → '+(b?b+'   '+Math.hypot(x-b[0],y-b[1]).toFixed(2)+' px':'unresolved')).join('\n')
+ $('zoom').textContent=zoom?'Whole image':'Inspect center at 8×'
+}
+for(const [i,input] of [$('ref'),$('render')].entries()){
+ input.onchange=async()=>{
+   const image=await createImageBitmap(input.files[0])
+   if(doc.size&&(image.width!==doc.size[0]||image.height!==doc.size[1]))return msg('Raster size mismatch')
+   doc.size=[image.width,image.height]
+   images[i]=image
+   msg(doc.size.join(' × '));draw()
+ }
+ const canvas=views[i]
+ canvas.oncontextmenu=e=>{
+   e.preventDefault()
+   if(locked||!images[i])return
+   zoom=false;draw();center=position(e);zoom=true;draw()
+ }
+ function position(e){
+   const rect=canvas.getBoundingClientRect()
+   const t=canvas.getContext('2d').getTransform().inverse()
+   const p=t.transformPoint({x:(e.clientX-rect.x)*canvas.width/rect.width,y:(e.clientY-rect.y)*canvas.height/rect.height})
+   return [p.x,p.y].map(v=>Math.round(v*2)/2)
+ }
+ canvas.onclick=e=>{
+   if(!images[i]||i!==Number(locked))return
+   const xy=position(e)
+   if(xy.some((v,k)=>v<0||v>=doc.size[k]))return
+   if(!locked){
+     const name=$('name').value.trim()
+     if(!name||doc.points.some(row=>row[0]===name))return msg('Enter a unique feature name before picking')
+     doc.points.push([name,xy,null]);$('name').value=''
+   }else selected()[2]=xy
+   msg(xy.join(', '));draw()
+ }
+}
+function save(){
+ const a=document.createElement('a')
+ a.href=URL.createObjectURL(new Blob([JSON.stringify(doc,null,2)],{type:'application/json'}))
+ a.download=locked?'measurements.json':'reference.json';a.click()
+ setTimeout(()=>URL.revokeObjectURL(a.href),2000)
+}
+function lock(){
+ locked=true;$('controls').hidden=true;$('measure').hidden=false;$('render').disabled=false
+ $('pick').replaceChildren(...doc.points.map(([label])=>new Option(label)))
+ $('restore').disabled=true;zoom=true;draw()
+}
+$('restore').onchange=async e=>{
+ const data=JSON.parse(await e.target.files[0].text())
+ if(!data.points?.length||!data.size||doc.size&&String(doc.size)!==String(data.size))return msg('Reference mismatch')
+ doc=data;lock()
+}
+$('freeze').onclick=()=>{if(doc.points.length){save();lock()}}
+$('zoom').onclick=()=>{if(!locked&&!center)return msg('Right-click the original to zoom at a feature');zoom=!zoom;draw()}
+$('undo').onclick=()=>{doc.points.pop();draw()}
+$('clear').onclick=()=>{selected()[2]=null;draw()}
+$('pick').onchange=draw
+$('save').onclick=save
+</script>

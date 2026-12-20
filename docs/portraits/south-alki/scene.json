@@ -1,0 +1,71 @@
+{
+  "id": "south-alki",
+  "title": "61st SW & SW Orleans",
+  "short": "South Alki",
+  "subtitle": "A tandem at the end of the Alki Point line",
+  "point": [
+    -122.4109522,
+    47.5711371
+  ],
+  "locationNote": "Paul Dorpat places the terminus at 61st and Orleans. The pin marks the west end of today's SW Orleans Street segment by the bend in 61st SW. The precise alignment of the 1909 platform is uncertain. The Alki line on the reference map ends about 800 m from this earlier terminus.",
+  "size": [
+    1200,
+    824
+  ],
+  "distance": 23.1,
+  "then": {
+    "file": "archive.jpg",
+    "date": "1909",
+    "credit": "Photographer unknown, courtesy of Old Seattle Paperworks",
+    "source": "https://pauldorpat.com/2016/06/19/seattle-now-then-the-kenney-home/",
+    "image": "https://pauldorpat.com/wp-content/uploads/2016/06/z-south-alki-trolley-stop-web.jpg",
+    "rights": "No license stated for this reproduction. Local study only.",
+    "collection": "Old Seattle Paperworks, Pike Place Market. Reproduced by Seattle Now & Then.",
+    "item": "WordPress attachment 36244",
+    "dateBasis": "Paul Dorpat, Tandem to South Alki, Pacific, August 25, 1991",
+    "originalSize": [
+      1200,
+      824
+    ],
+    "sha256": "c129575a9211f8a9d3f87c9cd57fc059279edfde7ef938aa0e6a42c383d4a274",
+    "dimensions": [
+      1200,
+      824
+    ],
+    "external": true
+  },
+  "now": {
+    "file": "recent.png",
+    "date": "Published 1991",
+    "credit": "Paul Dorpat, Pacific, The Seattle Times",
+    "source": "https://pauldorpat.com/2016/06/19/seattle-now-then-the-kenney-home/#attachment_36245",
+    "image": "https://pauldorpat.com/wp-content/uploads/2016/06/z-south-alki-trolley-station-web.jpg",
+    "rights": "No license stated for the photograph or publication scan. Local study only.",
+    "collection": "Seattle Now & Then, The Kenney Home, June 19, 2016",
+    "item": "WordPress attachment 36245",
+    "dateBasis": "Tandem to South Alki first ran August 25, 1991. Capture date unknown.",
+    "originalSize": [
+      796,
+      1518
+    ],
+    "cropXYWH": [
+      28,
+      542,
+      541,
+      370
+    ],
+    "sha256": "92fa27d199a03fc86dc0b47d64c3b193403f25cb00897f48071be77d81a0c908",
+    "sourceSha256": "06759b07f86696d275c0373a53ccd1dc3e86151ca1af81182d3850392edc0c80",
+    "dimensions": [
+      541,
+      370
+    ],
+    "external": true
+  },
+  "captions": [
+    "At South Alki in 1909, motor car 541 waits with trailer 269. The extra car carried passengers on busy beach runs.",
+    "The model follows the center entrances, high roof windows and wire basket on 541. The paint colors and hillside are estimates.",
+    "What if the tandem still ran? The shelter gives way to a sidewalk, with a row of cottages and a white fence across the tracks.",
+    "Paul Dorpat’s repeat, published in 1991, shows the cottages and paved street. This view comes from a newspaper scan."
+  ]
+}

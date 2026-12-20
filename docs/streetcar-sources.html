@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Photo archive | Seattle Streetcar History</title>
+<link rel="icon" href="tram.svg">
+<style>
+@font-face{font-family:Inter;src:url(inter.woff2)}
+*{box-sizing:border-box}
+body{margin:0 auto;background:#faf9f4;color:#232920;max-width:1140px;padding:34px 5vw 90px;font:15px/1.52 Inter,system-ui,sans-serif}
+h1,h2{font:normal 42px/1.07 Georgia;letter-spacing:-.047em;margin:1.1em 0 .34em}
+h1{font-size:clamp(48px,7vw,72px);margin:.55em 0 .25em}
+a{color:#a92e18;text-underline-offset:3px}a:hover{text-decoration-thickness:2px}
+p{max-width:76ch;margin:8px 0;color:#485047}header p{font-size:17px}
+.brand{display:inline-flex;align-items:center;gap:13px;font-weight:670;text-decoration:none;font-size:14px}
+#cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:26px 22px;margin-top:30px}
+article{font-size:13px}article a:first-child{display:block;font-size:17px;font-weight:640;text-decoration:none;margin-bottom:6px}
+article img{display:block;width:100%;aspect-ratio:1.76;object-fit:cover;border-radius:7px;margin-bottom:9px;background:#ddd}
+article img:hover{filter:contrast(1.1)}
+article p{margin:3px 0;font-size:13px;color:#55564f}
+article span{font-weight:610}article{overflow-wrap:anywhere}article summary{cursor:pointer;margin-top:6px;font-weight:600}details p{padding:4px 0}
+form,.bar{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+form{margin:22px 0 10px}
+input,select,button{font:inherit;background:#fff;border:1px solid #c8cbc2;border-radius:6px;padding:11px;min-width:0;max-width:100%}
+input{flex:1 0 210px}button{cursor:pointer;color:#a92e18}button:hover{border-color:currentColor}
+.bar{justify-content:space-between;font-size:13px;margin:14px 0}
+ul{list-style:none;padding:0;margin:0 0 18px}
+li{display:grid;gap:5px;padding:14px 0;border-top:1px solid #dddbd2;overflow-wrap:anywhere}
+li a{font-weight:555;color:#242c25;text-decoration:none}
+li a:hover{color:#a92e18;text-decoration:underline}
+small{font-size:13px;color:#65675e}
+#more{width:100%;background:transparent}
+@media(max-width:580px){body{padding-top:21px}h2{font-size:34px}input{flex-basis:100%}select{flex:1}header p{font-size:15px}}
+</style>
+</head>
+<body>
+<header><a class="brand" href="then-and-now.html"><img width="52" alt="" src="car.svg">Back to the streetcar map</a>
+<h1>Photo archive</h1>
+<p>Each comparison pairs two photographs with a historical 3D reconstruction and an imagined view with streetcars. The models estimate colors, dimensions and activity. Select a scene or <a href="#index">search the historical records</a>.</p></header>
+<p><a href="portraits/catalog.json" download="seattle-photo-credits.json">Download photo credits and locations (JSON)</a> · <a href="portraits/review/field-notes.zip" download>Research notes and model scripts (ZIP)</a></p>
+<section aria-label="Photograph credits" id="cards"></section>
+<section id="index">
+<h2>Historical records</h2>
+<p>Search by street, year, car number or collection. “Streetcars by title” uses the wording in the catalog. Wider searches include tracks, buildings and street scenes. The index includes leads that still need visual review. Some archives hold different prints of the same view.</p>
+<p>Records from <a href="https://commons.wikimedia.org/wiki/Category:History_of_streetcars_in_Seattle">Wikimedia Commons</a>, the <a href="https://atom.pnrarchive.org/index.php/street-railroads-3">Pacific Northwest Railroad Archive</a> and local history collections link to their source for credits and reuse information.</p>
+<form role="search"><input type="search" id="search" aria-label="Search records" placeholder="Try Yesler, 1939 or car 370"><select id="kind" aria-label="Record group"><option value="">All groups</option></select><button type="reset">Clear</button></form>
+<div class="bar"><strong role="status" id="count">Loading records…</strong><a href="archive-index.csv" download>Download index (CSV)</a></div>
+<ul id="records"></ul><button id="more" hidden>Show more records</button>
+</section>
+<script type="module" src="archive.js"></script>
+</body>
+</html>

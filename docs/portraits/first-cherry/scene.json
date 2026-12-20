@@ -1,0 +1,54 @@
+{
+  "id": "first-cherry",
+  "title": "First & Cherry",
+  "short": "Front Street",
+  "subtitle": "Looking northwest from Cherry Street after the Great Seattle Fire",
+  "point": [
+    -122.3343638,
+    47.6026172
+  ],
+  "locationNote": "Front Street, now First Avenue, just north of Cherry. OSM node 10743338429 on way 632177512 approximates the cable cars in the foreground. This 1889 cable route predates the map’s 1919 network.",
+  "size": [
+    2700,
+    3667
+  ],
+  "distance": 14.5,
+  "then": {
+    "file": "archive.jpg",
+    "date": "June 1889",
+    "credit": "Photographer unknown, courtesy of Dan Kerlee and Orv Mallott",
+    "source": "https://pauldorpat.com/2020/05/28/seattle-now-then-post-fire-front-street-cable-railway-1889/",
+    "image": "https://i0.wp.com/pauldorpat.com/wp-content/uploads/2020/05/NT-fire-and-cable-rail-THEN.jpg",
+    "dimensions": [
+      2700,
+      3667
+    ],
+    "sha256": "32a5dd310adc4076a5a1c64153f37a00620ff1482024d2b9cee14354214ebda0",
+    "rights": "No license stated for this scan. Keep local.",
+    "item": "Seattle Now & Then attachment 60328. No accession number given.",
+    "dateBasis": "The print says June 6, the date of the fire. Clay Eals argues the picture was taken days later, possibly June 18, when the press reported the resumption of service.",
+    "external": true
+  },
+  "now": {
+    "file": "recent.jpg",
+    "date": "2020",
+    "credit": "Jean Sherrard, Seattle Now & Then",
+    "source": "https://pauldorpat.com/2020/05/28/seattle-now-then-post-fire-front-street-cable-railway-1889/",
+    "image": "https://i0.wp.com/pauldorpat.com/wp-content/uploads/2020/05/NT-fire-and-cable-rail-NOW-10-inches-wide.jpg",
+    "dimensions": [
+      3000,
+      2951
+    ],
+    "sha256": "12385ba7c9ecfac1e75506e6dcb2c03dc3e423a7481676eb787a6c02dbcfb403",
+    "rights": "No license stated. Keep local.",
+    "item": "Seattle Now & Then attachment 60329",
+    "dateBasis": "Published May 28, 2020 in The Seattle Times. The caption places the scene near the fire’s 131st anniversary.",
+    "external": true
+  },
+  "captions": [
+    "Fifteen men pose with Front Street grip car 6 and trailer 2 beneath the burned shell of Merchants National Bank.",
+    "The gripman could engage a moving cable beneath the street to pull both cars. Paint, faces and the partly hidden ironwork are estimates.",
+    "An imagined stop at Cherry keeps the cable cars beside the newer garage and storefront. The wires above belong to trolley buses.",
+    "Collectors Dan Kerlee and Orv Mallott stand in the 2020 repeat. The ten-story parking garage behind them was built in 1968."
+  ]
+}

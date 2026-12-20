@@ -1,0 +1,48 @@
+{
+  "id": "rainier-pilgrim",
+  "title": "Rainier Avenue S & S Pilgrim Street",
+  "short": "Rainier Beach",
+  "subtitle": "Along Lake Washington beside Collier’s Service Station",
+  "point": [
+    -122.25456,
+    47.5168
+  ],
+  "locationNote": "Approximate alignment near the meeting of Rainier Avenue South and South Pilgrim Street. The Seattle & Rainier Valley Railway ran on a separate right of way here. This pin marks the car, not a documented stop. The reference map ends its Rainier line about 1.4 km from this view.",
+  "size": [
+    3083,
+    2400
+  ],
+  "distance": 49,
+  "then": {
+    "file": "archive.jpg",
+    "date": "May 11, 1936",
+    "credit": "Courtesy of the Seattle Municipal Archives, #10358, Series 2613-07",
+    "source": "https://archives.seattle.gov/digital-collections/index.php/Detail/objects/34054",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/75/Seattle_-_streetcar_in_Rainier_Beach%2C_1936_%2849920342852%29.jpg",
+    "rights": "City of Seattle Engineering Department. Public record. The copy via Wikimedia Commons is licensed CC BY 2.0. https://creativecommons.org/licenses/by/2.0/",
+    "sha256": "b8b1f7c3945e90141ba55720da9a4dcda8ce9df0b21514d0d19b685e469b7b90",
+    "dimensions": [
+      3083,
+      2400
+    ]
+  },
+  "now": {
+    "file": "recent.jpg",
+    "date": "September 18, 2016",
+    "credit": "Joe Mabel, Wikimedia Commons, CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Seattle_-_Stone_House_Cafe,_Bar,_and_Bakery_03.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Seattle_-_Stone_House_Cafe%2C_Bar%2C_and_Bakery_03.jpg",
+    "rights": "Joe Mabel. Original photograph under CC BY-SA 4.0. https://creativecommons.org/licenses/by-sa/4.0/",
+    "sha256": "16b76080661ad2a6836d4aa387f4f0b1138f81df6795f077a3fd27784ff1fa23",
+    "dimensions": [
+      4288,
+      2848
+    ]
+  },
+  "captions": [
+    "A Seattle & Rainier Valley interurban rounds the curve above a crew filling the lakeshore. Collier’s Service Station stands at left.",
+    "The model reads the car number as 108. The Pacific Northwest Railroad Archive identifies it as 103. Paint and dimensions are estimates.",
+    "Imagine the interurban still passing the stone café today. The model keeps the curve and turns the construction strip into a lakeside path.",
+    "Joe Mabel photographed the Stone House Cafe in 2016 from a closer angle across Rainier Avenue. Look for the white trim on the stone gable."
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "id": "second-bell",
+  "title": "Second Avenue & Bell Street",
+  "short": "Belltown",
+  "subtitle": "Looking northwest along Second Avenue toward Bell Street",
+  "point": [
+    -122.34553,
+    47.61395
+  ],
+  "locationNote": "Car 272 is just southeast of Bell Street. The pin estimates its position along Second Avenue from the gables on the southeast corner. The photograph does not establish a boarding stop. The nearest line on the 1919 map is about a block away.",
+  "size": [
+    1280,
+    700
+  ],
+  "distance": 18.7,
+  "then": {
+    "file": "archive.jpg",
+    "date": "c. 1940",
+    "credit": "Photographer unknown, Seattle Now & Then",
+    "source": "https://pauldorpat.com/2019/02/03/seattle-now-then-2nd-and-bell/",
+    "image": "https://pauldorpat.com/wp-content/uploads/2019/02/BELL-SECOND-ca.-1940-THEN.jpeg",
+    "rights": "No reproduction license identified. Local preview only.",
+    "dimensions": [
+      1280,
+      700
+    ],
+    "sha256": "4d5e778cb139e0a9125f09c1ac2e0a12e626e2ddc6748e7ee06ac5db44043bdf",
+    "repository": "Seattle Now & Then",
+    "item": "WordPress attachment 44943",
+    "external": true
+  },
+  "now": {
+    "file": "recent.jpg",
+    "date": "2019",
+    "credit": "Seattle Now & Then, posted by Jean Sherrard",
+    "source": "https://pauldorpat.com/2019/02/03/seattle-now-then-2nd-and-bell/",
+    "image": "https://pauldorpat.com/wp-content/uploads/2019/02/2nd-and-Bell-NOW.jpeg",
+    "rights": "Photographer not separately credited in the post. No reproduction license identified. Local preview only.",
+    "dimensions": [
+      1280,
+      846
+    ],
+    "sha256": "ca624b726a76054767bd292331684c9e2a3192763592270a6f6125d08be4e447",
+    "repository": "Seattle Now & Then",
+    "item": "WordPress attachment 44944",
+    "external": true
+  },
+  "captions": [
+    "Car 272 carries a route 1 placard and an Auditorium sign. The Wayne Apartments rise above the striped tavern awning.",
+    "A reconstruction of the streetcar and its folding fender. The colors, building depths and painted advertisement are estimates.",
+    "What if the rails had stayed? Car 272 shares Second Avenue with the storefronts and street trees of 2019.",
+    "The 2019 photograph shows a Solid Ground shuttle and the familiar gables above Neon Boots."
+  ]
+}

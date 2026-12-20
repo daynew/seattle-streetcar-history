@@ -1,0 +1,50 @@
+{
+  "id": "ballard-bridge",
+  "title": "Ballard Bridge",
+  "short": "Ballard",
+  "subtitle": "Opening day for the municipal streetcar over Salmon Bay",
+  "point": [
+    -122.376234,
+    47.66233
+  ],
+  "locationNote": "Approximate position on 15th Avenue NW approaching the south bascule pier, OSM way 370778207. The model follows Paul Dorpat’s account of the return trip and looks north. The print instead says the car was on its way to Ballard. This is a ceremonial photo stop. The nearest route drawn over Salmon Bay is about 150 m from this point.",
+  "size": [
+    1200,
+    835
+  ],
+  "distance": 11.75,
+  "then": {
+    "file": "archive.jpg",
+    "date": "Jan. 27, 1918",
+    "credit": "City of Seattle, Street and Sewer Department · Seattle Municipal Archives 12506, via Seattle Now & Then",
+    "source": "https://pauldorpat.com/2010/04/24/seattle-now-then-bound-for-ballard/",
+    "image": "https://pauldorpat.com/wp-content/uploads/2010/04/ballard-bridge-trolleyweb1.jpg",
+    "rights": "Unknown for this reproduction. Local study copy only.",
+    "sha256": "8a39ee344cdca303013d525df257cb51fd7e4ad824602c40a4fc554852f04f50",
+    "dimensions": [
+      1200,
+      835
+    ],
+    "external": true
+  },
+  "now": {
+    "file": "recent.jpg",
+    "date": "Published Nov. 5, 2025",
+    "credit": "Seattle Department of Transportation",
+    "source": "https://sdotblog.seattle.gov/2025/11/05/15th-ave-nw-and-ballard-bridge-project-complete/",
+    "image": "https://sdotblog.seattle.gov/wp-content/uploads/sites/10/2025/11/Image-03.jpg",
+    "rights": "SDOT. Redistribution permission unverified. Local study copy only.",
+    "sha256": "14fd13bf98c296e62e82035ca80b8bd0167e3045b27f533535a736a08d1f17bc",
+    "dimensions": [
+      2048,
+      1536
+    ],
+    "external": true
+  },
+  "captions": [
+    "Spectators crowd the plank deck beside car 108 on the inaugural municipal run to Ballard. Its destination sign reads SPECIAL.",
+    "The model looks north, following the account of a return trip. The print says the car was bound for Ballard. Paint colors and crowd details are estimates.",
+    "Imagine car 108 still crossing Salmon Bay. The rails share the inside lanes, and one control tower overlooks the modern deck.",
+    "SDOT looks south toward Interbay from above the same span after repaving. The green tower stands at the far end of the drawbridge, on the left."
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "madrona-union",
+  "title": "34th Avenue & E Union Street",
+  "short": "Madrona",
+  "subtitle": "Looking south on 34th Avenue at the East Cherry terminus",
+  "point": [
+    -122.289334,
+    47.612797
+  ],
+  "locationNote": "Car 376 stands on 34th Avenue just south of E Union. The pin estimates the car’s position from the photograph and Paul Dorpat’s account. The East Cherry service shown here is outside the selected 1919 network.",
+  "size": [
+    1300,
+    748
+  ],
+  "distance": 18,
+  "then": {
+    "file": "archive.jpg",
+    "date": "c. 1940",
+    "credit": "Photographer unknown, Seattle Now & Then, Madrona Hub",
+    "source": "https://pauldorpat.com/2011/05/21/seattle-now-then-madison-trolley-accident/",
+    "image": "https://pauldorpat.com/wp-content/uploads/2011/05/34th-union-then-web1.jpg",
+    "rights": "Unknown. Local reference only.",
+    "item": "WordPress attachment 14023",
+    "sha256": "9a5f4760452602e683b7d86c140394c6097dd1abc4e20dc56383f2d70d680406",
+    "dimensions": [
+      1300,
+      748
+    ],
+    "external": true
+  },
+  "now": {
+    "file": "recent.jpg",
+    "date": "Published 2006",
+    "credit": "Photographer uncredited, Pacific, via Seattle Now & Then",
+    "source": "https://pauldorpat.com/archivepage/seattle-now-then-madrona-park-end-of-the-line/",
+    "image": "https://pauldorpat.com/wp-content/uploads/2011/05/union-34th-06-noweb1.jpg",
+    "rights": "Unknown. Local reference only.",
+    "item": "WordPress attachment 14025, also published as 12914",
+    "sha256": "03c6d603efb1017621d331ab9e62c8fac004793983d24835d3fff0b96aaf1389",
+    "dimensions": [
+      1400,
+      935
+    ],
+    "external": true
+  },
+  "captions": [
+    "A uniformed man crosses in front of car 376 at Madrona. Both the roof box and the East Cherry placard show route 11.",
+    "The model reconstructs the open sightlines through the tram and the barber's striped pole across 34th. Paint, dimensions and the far collector are estimates.",
+    "What if car 376 still ran here? The clapboard shops keep their bay windows. A new storefront and autumn trees borrow from the 2006 view.",
+    "A trolleybus and a station wagon share the street in this repeat, published in late 2006. Look above the shops for the projecting bay."
+  ]
+}

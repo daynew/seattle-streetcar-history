@@ -1,0 +1,67 @@
+{
+  "id": "wallingford",
+  "title": "45th & Meridian",
+  "short": "Wallingford",
+  "subtitle": "Car 702 heading west on N 45th Street",
+  "point": [
+    -122.3337285,
+    47.6613657
+  ],
+  "locationNote": "Looking northeast across Meridian Avenue N and N 45th Street toward the A&P. Car 702 faces west. The photograph postdates the 1919 map.",
+  "osmNode": 53185828,
+  "size": [
+    1500,
+    955
+  ],
+  "distance": 19,
+  "then": {
+    "file": "archive.jpg",
+    "date": "1938–40",
+    "credit": "Photographer unknown, courtesy of Lawton Gowey",
+    "source": "https://pauldorpat.com/2011/10/08/seattle-now-then-section-lines-on-wallingford-hill/",
+    "image": "https://pauldorpat.com/wp-content/uploads/2011/10/45-meridian-w-trolley-then-mr1.jpg",
+    "rights": "No reuse license verified. Keep local.",
+    "item": "WordPress attachment 16239",
+    "dateBasis": "Paul Dorpat brackets the photograph with the A&P opening on March 11, 1938 and the end of Meridian streetcar service on May 5, 1940.",
+    "publication": "Seattle Now & Then",
+    "published": "2011-10-08",
+    "collection": "Courtesy of Lawton Gowey",
+    "photographer": null,
+    "attributionNote": "Dorpat suggests that Gowey’s father may have taken the photograph. He does not confirm an attribution.",
+    "originalFilename": "45-meridian-w-trolley-then-mr1.jpg",
+    "dimensions": [
+      1500,
+      955
+    ],
+    "sha256": "117b5538381aceba7687bc5279c76b16928547ee5d3df304e1df615f3f887e4d",
+    "dateType": "capture",
+    "external": true
+  },
+  "now": {
+    "file": "recent.jpg",
+    "date": "2011",
+    "credit": "Paul Dorpat",
+    "source": "https://pauldorpat.com/2011/10/08/seattle-now-then-section-lines-on-wallingford-hill/",
+    "image": "https://pauldorpat.com/wp-content/uploads/2011/10/45th-meridian-nowmr21.jpg",
+    "rights": "No reuse license verified. Keep local.",
+    "item": "WordPress attachment 16238",
+    "dateBasis": "Publication year. Dorpat identifies himself as the photographer but gives no exact exposure date.",
+    "publication": "Seattle Now & Then",
+    "published": "2011-10-08",
+    "originalFilename": "45th-meridian-nowmr21.jpg",
+    "dimensions": [
+      1500,
+      1141
+    ],
+    "sha256": "34500a593d920278661153c7c5669c0976aa7b36a1e8d3a2f143b723d45d5d30",
+    "photographer": "Paul Dorpat",
+    "dateType": "publication",
+    "external": true
+  },
+  "captions": [
+    "Car 702 stops outside the A&P. The photograph falls between the market’s opening in March 1938 and the end of Meridian streetcar service in May 1940.",
+    "Built in Cincinnati in 1913, car 702 measured just over 49 feet from light to light. The model estimates the paint colors and grocery displays.",
+    "The model brings car 702 back in place of the route 44 trolleybus. Above the coffee shop’s striped awnings, the old market’s terra-cotta trim survives.",
+    "Paul Dorpat’s photograph, published in 2011, shows a route 44 trolleybus bound for Ballard. Tully’s Coffee occupies the old market corner."
+  ]
+}

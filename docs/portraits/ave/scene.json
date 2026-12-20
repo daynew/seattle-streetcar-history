@@ -1,0 +1,67 @@
+{
+  "id": "ave",
+  "title": "University Way",
+  "short": "The Ave",
+  "subtitle": "Car 511 heading south on the 4300 block",
+  "point": [
+    -122.313162,
+    47.660447
+  ],
+  "locationNote": "Looking north on University Way NE. The pin approximates the position of car 511 between NE 43rd and NE 45th streets. The photograph postdates the 1919 map.",
+  "osmNode": 4696658397,
+  "size": [
+    1280,
+    768
+  ],
+  "distance": 16.5,
+  "then": {
+    "file": "archive.jpg",
+    "date": "c. 1939",
+    "credit": "Photographer unknown, courtesy of Lawton Gowey",
+    "source": "https://pauldorpat.com/2018/03/10/seattle-now-then-the-ave-trolley-ca-1939/",
+    "image": "https://pauldorpat.com/wp-content/uploads/2018/03/AVE-TROLLEY-Ca.-1939-then.jpeg",
+    "rights": "No reuse license verified. Keep local.",
+    "item": "WordPress attachment 41317",
+    "dateBasis": "Paul Dorpat dates the photograph to about 1939, before crews removed the rails in 1940.",
+    "publication": "Seattle Now & Then",
+    "published": "2018-03-10",
+    "collection": "Courtesy of Lawton Gowey",
+    "photographer": null,
+    "attributionNote": "Dorpat suggests James Turner or Lawton Gowey as possible photographers. Neither attribution is confirmed.",
+    "originalFilename": "AVE-TROLLEY-Ca.-1939-then.jpeg",
+    "dimensions": [
+      1280,
+      768
+    ],
+    "sha256": "bf245d319db2294731af6199b65508bffc2bb7488b6d871bf14a1ac6a519e5e8",
+    "dateType": "capture",
+    "external": true
+  },
+  "now": {
+    "file": "recent.jpg",
+    "date": "2018",
+    "credit": "Jean Sherrard",
+    "source": "https://pauldorpat.com/2018/03/10/seattle-now-then-the-ave-trolley-ca-1939/",
+    "image": "https://pauldorpat.com/wp-content/uploads/2018/03/AVE-TROLLEY-now.jpeg",
+    "rights": "The JPEG identifies Jean Sherrard as copyright holder. No reuse license verified. Keep local.",
+    "item": "WordPress attachment 41318",
+    "dateBasis": "Publication year. The JPEG and article identify the photographer but give no exact exposure date.",
+    "publication": "Seattle Now & Then",
+    "published": "2018-03-10",
+    "originalFilename": "AVE-TROLLEY-now.jpeg",
+    "dimensions": [
+      1280,
+      872
+    ],
+    "sha256": "19ba3c76dab8c179bdf3a29481df939a5dce0b15688f1f5218b378f2aadbf37a",
+    "photographer": "Jean Sherrard",
+    "dateType": "publication",
+    "external": true
+  },
+  "captions": [
+    "Car 511 heads south past the bookshops between NE 43rd and NE 45th. Its signs read 15 and Broadway.",
+    "Built in St. Louis in 1906, car 511 could run from either end. The model estimates the paint colors, street depth and distant shop details.",
+    "What if car 511 still passed the University Book Store? The model keeps the tracks and borrows the storefronts and flowering trees from the later photograph.",
+    "Jean Sherrard’s photograph, published in 2018, shows a route 73 bus beside the University Book Store. The rails came out in 1940."
+  ]
+}

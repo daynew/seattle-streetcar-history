@@ -4,6 +4,10 @@
 
 The [Seattle Streetcar Map](https://daynew.github.io/seattle-streetcar-history/map.html) follows 17 routes through a simulated day in 1919. Explore the stops, compare ridership estimates and see which details come from historical records.
 
+[Streetcars, then and now](https://daynew.github.io/seattle-streetcar-history/then-and-now.html) pairs archival and later photographs at 14 locations. Move the slider between the photograph, historical 3D reconstruction, imagined streetcar service and the later view. Choose **Explore in 3D** on either model to rotate it. The reconstructed colors, details and positions are estimates. The photo locations span several eras and services beyond the selected 1919 lines.
+
+The [photo archive](https://daynew.github.io/seattle-streetcar-history/streetcar-sources.html) links both photographs to their sources and includes a searchable collection of 2,046 records. The research download contains generators and measurements. Each viewer offers two editable Blender files. Most photographs load from their original publishers. If a publisher is unavailable, the viewer labels the substitute model and keeps the source link accessible.
+
 The homepage photograph is [Traffic at First and Pike, 1919](https://commons.wikimedia.org/wiki/File:Traffic_at_First_and_Pike,_1919_(MOHAI_6183).jpg) by Webster & Stevens, MOHAI 6183, public domain in the United States. [David B. Williams](https://streetsmartnaturalist.substack.com/p/a-streetcar-named-seattle) describes peak ridership and automobile competition. [HistoryLink](https://historylink.org/File/2536) documents the change to buses and rail removal in 1941.
 
 Open `Seattle-1919.html` for the standalone Seattle Streetcar Map. It includes the OpenStreetMap background, simulation and downloads. External links require a connection. The map logo links back to the homepage in the served version.
@@ -30,6 +34,16 @@ Run `npm ci` with Node 24. Run `npm run vendor` if the D3 imports change. Run `n
 With the web server running, use `npm test`. Set `CHROME` to the Chrome executable if it differs from `/usr/bin/google-chrome`. The test follows the map link from the homepage on desktop and phone, checks marker placement, lighting and clock speed, validates all three downloads and compares paused screenshots against `reference/`. Compare any changed views in `.shots/` before replacing the reference images. Text rasterization can vary by platform. Run `URL="file://$PWD/Seattle-1919.html" npm test` to repeat the checks against the offline copy.
 
 Run `npm run replay` to check the simulation clock for one minute in Chrome. To test the published site, run `URL=https://daynew.github.io/seattle-streetcar-history/ npm test`.
+
+## Verify the photo map
+
+From a checkout with the local server running, run `node verify-photos.mjs` for a browser smoke test. Pass the full Pages homepage URL with its trailing slash to check the deployed site. For a complete walkthrough of every map pin, directory row and Blender download, run the following command.
+
+```sh
+node .agents/skills/then-and-now/scripts/gallery.mjs http://localhost:5173/then-and-now.html .shots/gallery docs
+```
+
+All required viewer assets are committed in `docs/`. The [Then and Now skill](.agents/skills/then-and-now/SKILL.md) covers new reconstructions, source attribution and the private working directory used to prepare new assets. The local photo collection is outside Git. The public viewer uses the same catalog with external image references where redistribution is uncertain.
 
 ## Service evidence
 

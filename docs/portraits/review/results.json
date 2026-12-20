@@ -1,0 +1,654 @@
+{
+  "scenes": [
+    {
+      "name": "Wallingford",
+      "readings": [
+        {
+          "title": "First six before feedback",
+          "points": [
+            [
+              "W1 Left hydrant foot",
+              [
+                43.5,
+                748.5
+              ],
+              [
+                41.5,
+                748
+              ],
+              2.0615528128088303
+            ],
+            [
+              "W2 Left A&P oval",
+              [
+                61.0,
+                412.5
+              ],
+              [
+                64.5,
+                407
+              ],
+              6.519202405202649
+            ],
+            [
+              "W3 Suspended board",
+              [
+                657.5,
+                258
+              ],
+              [
+                655.5,
+                262.5
+              ],
+              4.924428900898052
+            ],
+            [
+              "W4 Tram lamp",
+              [
+                857.5,
+                678.5
+              ],
+              [
+                850.5,
+                679
+              ],
+              7.0178344238090995
+            ],
+            [
+              "W5 Side zero",
+              [
+                1234,
+                641
+              ],
+              [
+                1235.5,
+                645
+              ],
+              4.272001872658765
+            ],
+            [
+              "W6 Low crossarm",
+              [
+                1248.5,
+                312.5
+              ],
+              [
+                1246,
+                314.5
+              ],
+              3.2015621187164243
+            ]
+          ],
+          "median": 4.598215386778408,
+          "max": 7.0178344238090995,
+          "pass": 0
+        },
+        {
+          "title": "Same six after feedback",
+          "points": [
+            [
+              "W1 Left hydrant foot",
+              [
+                43.5,
+                748.5
+              ],
+              [
+                43.5,
+                748
+              ],
+              0.5
+            ],
+            [
+              "W2 Left A&P oval",
+              [
+                61.0,
+                412.5
+              ],
+              [
+                60.5,
+                412.5
+              ],
+              0.5
+            ],
+            [
+              "W3 Suspended board",
+              [
+                657.5,
+                258
+              ],
+              [
+                658.5,
+                258
+              ],
+              1.0
+            ],
+            [
+              "W4 Tram lamp",
+              [
+                857.5,
+                678.5
+              ],
+              [
+                857.5,
+                679
+              ],
+              0.5
+            ],
+            [
+              "W5 Side zero",
+              [
+                1234,
+                641
+              ],
+              [
+                1234.5,
+                641
+              ],
+              0.5
+            ],
+            [
+              "W6 Low crossarm",
+              [
+                1248.5,
+                312.5
+              ],
+              [
+                1248,
+                312.5
+              ],
+              0.5
+            ]
+          ],
+          "median": 0.5,
+          "max": 1.0,
+          "pass": 6
+        },
+        {
+          "title": "Six new features before feedback",
+          "points": [
+            [
+              "W7 Display window sill",
+              [
+                14,
+                679
+              ],
+              null,
+              null
+            ],
+            [
+              "W8 Supermarket fascia corner",
+              [
+                256.5,
+                349.5
+              ],
+              [
+                255,
+                349
+              ],
+              1.5811388300841898
+            ],
+            [
+              "W9 Tram central windshield",
+              [
+                831,
+                614
+              ],
+              [
+                826,
+                613
+              ],
+              5.0990195135927845
+            ],
+            [
+              "W10 Chimney crown",
+              [
+                1258.5,
+                330
+              ],
+              [
+                1258.5,
+                330
+              ],
+              0.0
+            ],
+            [
+              "W11 Trolley contact head",
+              [
+                1340.5,
+                339.5
+              ],
+              [
+                1339.5,
+                337.5
+              ],
+              2.23606797749979
+            ],
+            [
+              "W12 Rightmost automobile hub",
+              [
+                1478.5,
+                656.5
+              ],
+              [
+                1495,
+                645
+              ],
+              20.112185361118765
+            ]
+          ],
+          "median": 2.23606797749979,
+          "max": 20.112185361118765,
+          "pass": 2
+        },
+        {
+          "title": "New features after feedback",
+          "points": [
+            [
+              "W7 Display window sill",
+              [
+                14,
+                679
+              ],
+              [
+                15,
+                679
+              ],
+              1.0
+            ],
+            [
+              "W8 Supermarket fascia corner",
+              [
+                256.5,
+                349.5
+              ],
+              [
+                255,
+                349
+              ],
+              1.5811388300841898
+            ],
+            [
+              "W9 Tram central windshield",
+              [
+                831,
+                614
+              ],
+              [
+                831.5,
+                613
+              ],
+              1.118033988749895
+            ],
+            [
+              "W10 Chimney crown",
+              [
+                1258.5,
+                330
+              ],
+              [
+                1258.5,
+                330
+              ],
+              0.0
+            ],
+            [
+              "W11 Trolley contact head",
+              [
+                1340.5,
+                339.5
+              ],
+              [
+                1340.5,
+                339
+              ],
+              0.5
+            ],
+            [
+              "W12 Rightmost automobile hub",
+              [
+                1478.5,
+                656.5
+              ],
+              [
+                1478.5,
+                656
+              ],
+              0.5
+            ]
+          ],
+          "median": 0.75,
+          "max": 1.5811388300841898,
+          "pass": 6
+        }
+      ],
+      "note": "The first six checks came after the initial profile corrections. A second reader measured the fixes. The new six were chosen before seeing the revised renders. The same reviewer checked both sets on the delivered model. After feedback, these are fitted results. The space between landmarks remains approximate."
+    },
+    {
+      "name": "University Way",
+      "readings": [
+        {
+          "title": "First six before feedback",
+          "points": [
+            [
+              "A1 Upper left S",
+              [
+                114,
+                22.5
+              ],
+              [
+                113.5,
+                27.5
+              ],
+              5.024937810560445
+            ],
+            [
+              "A2 Lower 15 frame",
+              [
+                410.5,
+                453
+              ],
+              [
+                412.5,
+                453.5
+              ],
+              2.0615528128088303
+            ],
+            [
+              "A3 Tram lamp",
+              [
+                473,
+                442.5
+              ],
+              [
+                474,
+                442.5
+              ],
+              1.0
+            ],
+            [
+              "A4 Sidewalk lamp tip",
+              [
+                614.5,
+                323.5
+              ],
+              [
+                612,
+                312
+              ],
+              11.76860229593982
+            ],
+            [
+              "A5 Book store panel",
+              [
+                716.5,
+                127
+              ],
+              [
+                719,
+                126
+              ],
+              2.692582403567252
+            ],
+            [
+              "A6 Rear spare wheel",
+              [
+                1195,
+                512.5
+              ],
+              [
+                1199,
+                505.5
+              ],
+              8.06225774829855
+            ]
+          ],
+          "median": 3.8587601070638486,
+          "max": 11.76860229593982,
+          "pass": 1
+        },
+        {
+          "title": "Same six after feedback",
+          "points": [
+            [
+              "A1 Upper left S",
+              [
+                114,
+                22.5
+              ],
+              [
+                113.5,
+                23
+              ],
+              0.7071067811865476
+            ],
+            [
+              "A2 Lower 15 frame",
+              [
+                410.5,
+                453
+              ],
+              [
+                411,
+                453
+              ],
+              0.5
+            ],
+            [
+              "A3 Tram lamp",
+              [
+                473,
+                442.5
+              ],
+              [
+                473.5,
+                442.5
+              ],
+              0.5
+            ],
+            [
+              "A4 Sidewalk lamp tip",
+              [
+                614.5,
+                323.5
+              ],
+              [
+                614.5,
+                323.5
+              ],
+              0.0
+            ],
+            [
+              "A5 Book store panel",
+              [
+                716.5,
+                127
+              ],
+              [
+                716.5,
+                128
+              ],
+              1.0
+            ],
+            [
+              "A6 Rear spare wheel",
+              [
+                1195,
+                512.5
+              ],
+              [
+                1195,
+                512
+              ],
+              0.5
+            ]
+          ],
+          "median": 0.5,
+          "max": 1.0,
+          "pass": 6
+        },
+        {
+          "title": "Six new features before feedback",
+          "points": [
+            [
+              "A7 Left automobile running board",
+              [
+                165.5,
+                568.5
+              ],
+              [
+                174.5,
+                619.5
+              ],
+              51.78802950489621
+            ],
+            [
+              "A8 Tram circular fitting",
+              [
+                498.5,
+                417
+              ],
+              [
+                499,
+                416.5
+              ],
+              0.7071067811865476
+            ],
+            [
+              "A9 Tram advertising panel",
+              [
+                560,
+                472.5
+              ],
+              [
+                564.5,
+                470
+              ],
+              5.1478150704935
+            ],
+            [
+              "A10 Upper bay projection",
+              [
+                653.5,
+                142.5
+              ],
+              [
+                696.5,
+                119.5
+              ],
+              48.76474136094644
+            ],
+            [
+              "A11 Parked auto rear glass",
+              [
+                712.5,
+                440
+              ],
+              [
+                711.5,
+                432
+              ],
+              8.06225774829855
+            ],
+            [
+              "A12 Used books blade lettering",
+              [
+                890.5,
+                320.5
+              ],
+              [
+                872,
+                320
+              ],
+              18.506755523321747
+            ]
+          ],
+          "median": 13.284506635810148,
+          "max": 51.78802950489621,
+          "pass": 1
+        },
+        {
+          "title": "New features after feedback",
+          "points": [
+            [
+              "A7 Left automobile running board",
+              [
+                165.5,
+                568.5
+              ],
+              [
+                166,
+                569
+              ],
+              0.7071067811865476
+            ],
+            [
+              "A8 Tram circular fitting",
+              [
+                498.5,
+                417
+              ],
+              [
+                499,
+                416.5
+              ],
+              0.7071067811865476
+            ],
+            [
+              "A9 Tram advertising panel",
+              [
+                560,
+                472.5
+              ],
+              [
+                559.5,
+                472
+              ],
+              0.7071067811865476
+            ],
+            [
+              "A10 Upper bay projection",
+              [
+                653.5,
+                142.5
+              ],
+              [
+                654,
+                143
+              ],
+              0.7071067811865476
+            ],
+            [
+              "A11 Parked auto rear glass",
+              [
+                712.5,
+                440
+              ],
+              [
+                712.5,
+                440
+              ],
+              0.0
+            ],
+            [
+              "A12 Used books blade lettering",
+              [
+                890.5,
+                320.5
+              ],
+              [
+                892,
+                320
+              ],
+              1.5811388300841898
+            ]
+          ],
+          "median": 0.7071067811865476,
+          "max": 1.5811388300841898,
+          "pass": 6
+        }
+      ],
+      "note": "The first six checks used the original author\u2019s complete model. The second reader found the largest remaining discrepancies in the foreground running board and upper bay window. The same reviewer checked both sets on the delivered model. After feedback, these are fitted results. The space between landmarks remains approximate."
+    }
+  ],
+  "continuity": "Across the two historical and two imagined views, 35 of 36 regions had a clear strongest edge match at zero displacement. The lower left road surface in the imagined Ave view was ambiguous. Two direct rail profiles at x = 416 and 424 matched at y = 554 and 558. The grille edge at x = 395 changes contrast against the shadow and could not be scored automatically. Clean builds differed by less than 0.0001 per color channel on average on a 0\u2013255 scale."
+}

@@ -1,0 +1,56 @@
+{
+  "id": "broadway-james",
+  "title": "Broadway & James",
+  "short": "First Hill",
+  "subtitle": "North on Broadway at the James Street cable terminal",
+  "point": [
+    -122.3207746,
+    47.6072341
+  ],
+  "locationNote": "Broadway meets James Street and East James Way at OSM node 53073247. The pin marks the photographed junction. The route 11 display belongs to the photograph’s era.",
+  "size": [
+    1200,
+    653
+  ],
+  "distance": 29.5,
+  "then": {
+    "file": "archive.jpg",
+    "date": "Feb. 18, 1940 (PNRA)",
+    "credit": "Harold Hill · Pacific Northwest Railroad Archive WWASMR-11-005 · print courtesy of Lawton Gowey",
+    "source": "https://atom.pnrarchive.org/index.php/seattle-municipal-railway-car-501-seattle-washington-1940",
+    "image": "https://i0.wp.com/pauldorpat.com/wp-content/uploads/2016/04/x-james-street-cable-power-house-james-and-broadway-lk-north-ca-1939-web.jpg",
+    "rights": "Subject to PNRA reproduction policy. Local comparison only.",
+    "repository": "Pacific Northwest Railroad Archive, Walter W. Ainsworth Collection. US WaBuPNRA D0063-010-014-001-012-WWASMR-11-005.",
+    "dateBasis": "PNRA catalog date. Seattle Now & Then estimates 1939 on this print and reports the last James service on February 17, 1940. Exact date uncertain.",
+    "sha256": "2a119f89eecb8e0400d59fc7a7d1151f554a17cf875c7026ef2688a10213f903",
+    "dimensions": [
+      1200,
+      653
+    ],
+    "printSource": "https://pauldorpat.com/2016/04/16/seattle-now-then-james-street-cable-cars/",
+    "archiveImage": "https://atom.pnrarchive.org/uploads/r/pacific-northwest-railroad-archive-burien-wa-3/a/c/f/acf1b586aea791d9c9bba779c309d86a5f87aa74b97cd9bb5389628d041b1e7e/WWASMR-11-005.jpg",
+    "external": true
+  },
+  "now": {
+    "file": "recent.jpg",
+    "date": "2021",
+    "credit": "Jean Sherrard · Seattle Now & Then",
+    "source": "https://pauldorpat.com/2021/10/21/seattle-now-then-streetcar-and-cable-car-broadway-and-james-1940/",
+    "image": "https://i0.wp.com/pauldorpat.com/wp-content/uploads/2021/10/NT-streetcar-book-NOW.jpg",
+    "rights": "Jean Sherrard. Redistribution unconfirmed. Local comparison only.",
+    "repository": "Seattle Now & Then, October 21, 2021. No archive identifier supplied.",
+    "dateBasis": "Published in 2021. File metadata records September 2021.",
+    "sha256": "2b219b419000cd7cdf5d6e7724fe46d59704837a2d4f474eae2c4c73feffa3ac",
+    "dimensions": [
+      3000,
+      2000
+    ],
+    "external": true
+  },
+  "captions": [
+    "Car 501 heads north on route 11. Cable car 71 stands beside the Union Trunk powerhouse. The archive dates this view to Feb. 18, a day after the reported last James Street run.",
+    "The model reconstructs the crossing and the Policemen’s Ball poster on 501. Paint colors and building depths are estimates.",
+    "Imagine both cars still meeting beside First Hill’s glass buildings and green bike lane. The historic cable terminal is gone.",
+    "Jean Sherrard photographed author Mike Bergman beside a gold First Hill streetcar in 2021."
+  ]
+}

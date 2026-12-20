@@ -1,0 +1,4 @@
+interface:
+  display_name: "Then and Now"
+  short_description: "Reconstruct historical street photos in 3D"
+  default_prompt: "Use $then-and-now to reconstruct a historical street scene and show it alongside an imagined present and a real contemporary photograph. Credit both sources and add Seattle scenes to the shared map."
